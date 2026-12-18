@@ -1,0 +1,52 @@
+{
+  "id": "newsbytes",
+  "name": "NewsBytes",
+  "aliases": ["newsbytesapp.com", "News Bytes", "NewsBytes-Short News, News App"],
+  "about": "A short-form digital news outlet (summaries and timelines from an in-house content engine) covering India, world, business, sports, tech, auto and entertainment.",
+  "owner": { "value": "Elysium Labs Private Limited, Gurugram, India", "refs": ["G6-F34", "G6-F36", "G6-F37"] },
+  "relevance": {
+    "value": "Indian",
+    "reason": "Indian company with national Indian news; 92.4% of visits from India.",
+    "refs": ["G6-F32", "G6-F33"]
+  },
+  "surfaces": [
+    {
+      "row": 22,
+      "environment": "Web/mWeb",
+      "environmentNote": "The CSV row is the website.",
+      "platforms": ["Web"],
+      "media": ["Display"],
+      "mediaNote": "No ad slots could be verified (the site blocks automated reading and the old Android app shows no ads). Display is assumed only because the row is on a web rate card.",
+      "mediaAssumed": true,
+      "refs": ["E001"],
+      "mau": {
+        "verdict": "contradicted",
+        "reference": 3430000,
+        "referenceLabel": "Semrush, Nov 2026: 3.43M visits from India (3.71M worldwide)",
+        "refs": ["G6-F32", "G6-F36", "G6-F37"],
+        "note": "The CSV's 15M monthly users is 4.4x the monthly India visits. It matches company claims from 2020 (13–17M), not current traffic."
+      }
+    }
+  ],
+  "languages": [
+    { "language": "English", "depth": "core", "refs": ["G6-F33", "G6-F38"] },
+    { "language": "Hindi", "depth": "full", "refs": ["G6-F33", "G6-F35"], "note": "Hindi edition, listed by Muck Rack." }
+  ],
+  "unclearLanguages": [{ "language": "Tamil, Telugu", "note": "Sections were planned or seen in search results, but the pages could not be opened." }],
+  "otherLanguages": [],
+  "categories": [{ "category": "News", "role": "primary", "refs": ["G6-F32", "G6-F33"] }],
+  "categoryNotes": "Sports, business, tech, auto and entertainment are sections of a news site, so they appear as affinities.",
+  "footprint": { "national": true, "states": [], "refs": ["G6-F33"] },
+  "affinities": [
+    { "affinity": "News followers", "refs": ["G6-F33"] },
+    { "affinity": "Sports fans", "refs": ["G6-F36", "G6-F38"] },
+    { "affinity": "Tech & gadget enthusiasts", "refs": ["G6-F38"] },
+    { "affinity": "Auto intenders", "refs": ["G6-F33", "G6-F38"] },
+    { "affinity": "Business & finance followers", "refs": ["G6-F33"] }
+  ],
+  "evidence": {},
+  "flags": [
+    { "kind": "mau", "label": "Users figure contradicted", "detail": "15M monthly users against 3.43M monthly India visits (Semrush, Nov 2026). Kept as given, confidence Low; budget and reach figures for NewsBytes are likely overstated." }
+  ],
+  "related": []
+}

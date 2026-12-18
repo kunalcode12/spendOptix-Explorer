@@ -1,0 +1,52 @@
+{
+  "id": "hindustan-times",
+  "name": "Hindustan Times",
+  "aliases": ["hindustantimes.com", "HT", "Hindustan Times: News & ePaper", "HT Bangla", "HT Telugu"],
+  "about": "The English news website of the Hindustan Times daily (HT Media), with HT-branded Bengali and Telugu editions on subdomains. Not the same as Live Hindustan (Hindi).",
+  "owner": { "value": "HT Media Ltd, New Delhi, India", "refs": ["G5-F27", "G5-F28", "G5-F33"] },
+  "relevance": {
+    "value": "Indian",
+    "reason": "Indian owner and Indian national news; 75.8% of visits from India (14.6% from the US).",
+    "refs": ["G5-F27", "G5-F29"]
+  },
+  "surfaces": [
+    {
+      "row": 26,
+      "environment": "Web/mWeb",
+      "environmentNote": "The CSV row is the website domain.",
+      "platforms": ["Web"],
+      "media": ["Display", "Video"],
+      "mediaNote": "An ad marketplace sells display and video across HT's news verticals; a reseller lists banners and brand video; the app has short video news.",
+      "refs": ["G5-F3", "G5-F31", "G5-F40"],
+      "mau": {
+        "verdict": "questioned",
+        "reference": 43670000,
+        "referenceLabel": "Semrush, Nov 2026: 43.67M visits from India (57.58M worldwide)",
+        "refs": ["G5-F29", "G5-F35"],
+        "note": "The CSV's 60M monthly users is more than the 43.67M monthly India visits; users cannot exceed visits unless Semrush undercounts. Similarweb shows traffic down 63% year on year."
+      }
+    }
+  ],
+  "languages": [
+    { "language": "English", "depth": "core", "refs": ["G5-F27"] },
+    { "language": "Bengali", "depth": "full", "refs": ["G5-F31", "G5-F32", "G5-F39"], "note": "HT Bangla edition (bangla.hindustantimes.com)." },
+    { "language": "Telugu", "depth": "full", "refs": ["G5-F31", "G5-F32", "G5-F33"], "note": "HT Telugu edition (telugu.hindustantimes.com)." }
+  ],
+  "unclearLanguages": [{ "language": "Marathi, Tamil, Kannada", "note": "Editions launched in Sep 2022; current status not verified and the 2026 app lists only English, Bangla and Telugu." }],
+  "otherLanguages": [],
+  "categories": [{ "category": "News", "role": "primary", "refs": ["G5-F27", "G5-F31"] }],
+  "categoryNotes": "Sports, business, lifestyle and tech are sections of a news site, so they appear as affinities. Not Regional: English is its main language.",
+  "footprint": { "national": true, "states": [], "refs": ["G5-F27", "G5-F29"] },
+  "affinities": [
+    { "affinity": "Cricket fans", "refs": ["G5-F30"], "note": "Top search keywords include live scores and IPL matches." },
+    { "affinity": "Sports fans", "refs": ["G5-F30"] },
+    { "affinity": "News followers", "refs": ["G5-F31"] },
+    { "affinity": "Business & finance followers", "refs": ["G5-F31", "G5-F39"] },
+    { "affinity": "Tech & gadget enthusiasts", "refs": ["G5-F31"] }
+  ],
+  "evidence": {},
+  "flags": [
+    { "kind": "mau", "label": "Users figure questioned", "detail": "60M monthly users is above Semrush's 43.67M monthly India visits (Nov 2026). Kept as given, confidence Low." }
+  ],
+  "related": [{ "id": "live-hindustan", "note": "Same group (HT Media); different language and audience." }]
+}

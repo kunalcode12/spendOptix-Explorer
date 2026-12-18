@@ -1,0 +1,41 @@
+{
+  "id": "tcl-channel",
+  "name": "TCL Channel",
+  "aliases": ["TCL CHANNEL", "TCL Channel (Android TV)"],
+  "about": "TCL's content-hub app for TCL Android/Google TVs, streaming free handpicked movies, TV shows and live channels. India availability could not be confirmed.",
+  "owner": { "value": "TCL Group", "refs": ["G3-tcl-channel-F1"] },
+  "relevance": {
+    "value": "India presence not verified",
+    "reason": "No opened page shows TCL Channel in India: TCL India's own guide to free live TV does not mention it, and no India line-up was found.",
+    "refs": ["G3-tcl-channel-F1", "G3-tcl-channel-F2"]
+  },
+  "surfaces": [
+    {
+      "row": 15,
+      "environment": "CTV",
+      "environmentNote": "An Android TV app on TCL TV screens.",
+      "platforms": ["CTV/Smart TV"],
+      "media": ["Video"],
+      "mediaNote": "Free movies and live channels. Ad SDKs not scanned; display not evidenced.",
+      "refs": ["G3-tcl-channel-F1"],
+      "mau": {
+        "verdict": "unverifiable",
+        "reference": null,
+        "referenceLabel": "No India figure; appgoblin models about 5.8M monthly users worldwide",
+        "refs": ["G3-tcl-channel-F1"],
+        "note": "The CSV's 3.5M matches no source."
+      }
+    }
+  ],
+  "languages": [],
+  "unclearLanguages": [{ "language": "All", "note": "No India line-up was found." }],
+  "otherLanguages": [],
+  "categories": [{ "category": "Entertainment", "role": "primary", "refs": ["G3-tcl-channel-F1"] }],
+  "footprint": { "national": false, "states": [], "refs": [], "unknown": true, "note": "Not verified: India availability is unconfirmed." },
+  "affinities": [{ "affinity": "Movie buffs", "refs": ["G3-tcl-channel-F1"] }],
+  "evidence": {},
+  "flags": [
+    { "kind": "foreign", "label": "India presence not verified", "detail": "Hidden by default. No evidence that TCL Channel runs on Indian TCL TVs today." }
+  ],
+  "related": [{ "id": "browsehere", "note": "Same developer (TCL Group)." }]
+}

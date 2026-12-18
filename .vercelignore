@@ -1,0 +1,19 @@
+# Files that must never be uploaded to Vercel: local keys, private notes,
+# and the assignment inputs (the CSV is already copied to data/raw/).
+.env*
+!.env.example
+/.work/
+PRIVATE_EXPLAINER.md
+SUBMISSION_EMAIL.md
+/*.pdf
+/SpendOptix inventory sample.csv
+
+# Build output and test artefacts (Vercel builds from source)
+/node_modules/
+/.next/
+/out/
+/test-results/
+/playwright-report/
+/blob-report/
+/coverage/
+*.tsbuildinfo

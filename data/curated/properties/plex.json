@@ -1,0 +1,49 @@
+{
+  "id": "plex",
+  "name": "Plex",
+  "aliases": ["Plex: Find Movies & TV Shows", "Plex: Discover Movies & Shows"],
+  "about": "A US media app: stream your own media server plus Plex's free ad-supported catalogue of 50,000+ movies and shows and hundreds of free live channels.",
+  "owner": { "value": "Plex, Inc., Campbell, California, USA", "refs": ["G4-F42", "G4-F50"] },
+  "relevance": {
+    "value": "Foreign-focused",
+    "reason": "A US service built on a Hollywood catalogue. It is in the India App Store with INR pricing, but its Hindi channels were launched for US viewers and India availability of the free catalogue is not verified.",
+    "refs": ["G4-F45", "G4-F46", "G4-F51", "G4-F55"]
+  },
+  "surfaces": [
+    {
+      "row": 8,
+      "environment": "OTT",
+      "environmentNote": "A video-streaming catalogue app (free movies and live channels).",
+      "platforms": ["Android", "iOS"],
+      "media": ["Video"],
+      "mediaNote": "Free tier with pre-roll and ad breaks, sold programmatically. Display not evidenced.",
+      "refs": ["G4-F45", "G4-F50", "G4-F51", "G4-F54"],
+      "mau": {
+        "verdict": "unverifiable",
+        "reference": null,
+        "referenceLabel": "Only worldwide figures (16M streaming users, 2023; Wikipedia)",
+        "refs": ["G4-F43", "G4-F45"],
+        "note": "No India figure was found."
+      }
+    }
+  ],
+  "languages": [{ "language": "English", "depth": "core", "refs": ["G4-F51"], "note": "Hollywood studio catalogue." }],
+  "unclearLanguages": [{ "language": "Hindi", "note": "Hindi FAST channels launched for US viewers in 2022; availability in India not verified." }],
+  "otherLanguages": [],
+  "categories": [
+    { "category": "Entertainment", "role": "primary", "refs": ["G4-F45", "G4-F47"] },
+    { "category": "Sports", "role": "secondary", "refs": ["G4-F48"], "note": "Live sports channels." },
+    { "category": "News", "role": "secondary", "refs": ["G4-F48"], "note": "Live news channels." },
+    { "category": "Kids", "role": "secondary", "refs": ["G4-F48"], "note": "Kids' channels." }
+  ],
+  "footprint": { "national": true, "states": [], "refs": ["G4-F45", "G4-F46"], "note": "App available nationally with INR pricing; free content in India not verified." },
+  "affinities": [
+    { "affinity": "Movie buffs", "refs": ["G4-F47"] },
+    { "affinity": "Sports fans", "refs": ["G4-F48"] },
+    { "affinity": "News followers", "refs": ["G4-F48"] },
+    { "affinity": "Young parents", "refs": ["G4-F48"] }
+  ],
+  "evidence": {},
+  "flags": [{ "kind": "foreign", "label": "Foreign-focused", "detail": "Hidden by default: a US catalogue; its Hindi channels target US viewers." }],
+  "related": []
+}

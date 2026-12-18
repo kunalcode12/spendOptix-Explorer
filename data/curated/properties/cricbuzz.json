@@ -1,0 +1,60 @@
+{
+  "id": "cricbuzz",
+  "name": "Cricbuzz",
+  "aliases": ["cricbuzz.com", "m.cricbuzz.com", "Cricbuzz Live Cricket Scores", "Cricbuzz - Live Cricket Scores", "Cricbuzz Plus"],
+  "about": "Cricket live scores, ball-by-ball commentary, news, stats and original cricket video (Cricbuzz Live) on the web and in apps. India's top sports publisher by Comscore reach.",
+  "owner": { "value": "Times Internet (The Times Group), India; app provider Cricbuzz Platforms Ltd", "refs": ["G6-F16", "G6-F20", "G6-F30"] },
+  "relevance": {
+    "value": "Indian",
+    "reason": "Indian owner; INR pricing; Comscore's top sports publisher in India; 67.9% of visits from India.",
+    "refs": ["G6-F20", "G6-F26", "G6-F27"]
+  },
+  "surfaces": [
+    {
+      "row": 23,
+      "environment": "Web/mWeb",
+      "environmentNote": "The CSV row is the website cricbuzz.com.",
+      "platforms": ["Web"],
+      "media": ["Display", "Video"],
+      "mediaNote": "A reseller sells banners, roadblocks and outstream video; the Cricbuzz Live video show runs on the website and apps.",
+      "refs": ["G6-F18", "G6-F21", "G6-F22", "G6-F30"],
+      "mau": {
+        "verdict": "corroborated",
+        "reference": 53000000,
+        "referenceLabel": "Comscore, Jun 2025: 53M unique visitors on desktop and mobile web",
+        "refs": ["G6-F27", "G6-F28", "G6-F29"],
+        "note": "The CSV's 60M is 1.13x the Comscore web figure."
+      }
+    }
+  ],
+  "languages": [{ "language": "English", "depth": "core", "refs": ["G6-F20"] }],
+  "unclearLanguages": [{ "language": "Hindi, Tamil, Telugu, Kannada, Marathi, Bengali", "note": "Listed on Wikipedia, but the only verified vernacular product is an app last updated in 2022 and since delisted." }],
+  "otherLanguages": [],
+  "categories": [
+    { "category": "Sports", "role": "primary", "refs": ["G6-F20", "G6-F26"] },
+    { "category": "News", "role": "secondary", "refs": ["G6-F21"], "note": "Cricket news and editorials." },
+    { "category": "Gaming", "role": "secondary", "refs": ["G6-F19"], "note": "Cricbuzz11 fantasy platform (2025, Wikipedia)." }
+  ],
+  "footprint": { "national": true, "states": [], "refs": ["G6-F26"], "note": "National, with a large overseas audience (US 6.5%, Bangladesh 3.6%, Pakistan 3.4% of visits)." },
+  "affinities": [
+    { "affinity": "Cricket fans", "refs": ["G6-F20", "G6-F26", "G6-F27"] },
+    { "affinity": "Sports fans", "refs": ["G6-F20", "G6-F26", "G6-F27"] }
+  ],
+  "evidence": {
+    "gender": { "male": 0.84, "refs": ["G6-F31"], "label": "Reseller (The Media Ant): 84% male / 16% female" },
+    "age": {
+      "bands": [
+        { "from": 12, "to": 15, "pct": 1 },
+        { "from": 16, "to": 19, "pct": 21 },
+        { "from": 20, "to": 29, "pct": 38 },
+        { "from": 30, "to": 39, "pct": 16 },
+        { "from": 40, "to": 49, "pct": 10 },
+        { "from": 50, "to": 64, "pct": 14 }
+      ],
+      "refs": ["G6-F31"],
+      "label": "Reseller (The Media Ant) age bands 12–15 … 50+, converted to the brief's bands assuming even spread within each band"
+    }
+  },
+  "flags": [],
+  "related": [{ "id": "navbharat-times", "note": "Sister Times Internet property." }]
+}

@@ -1,0 +1,38 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# testing
+/coverage
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# env files hold real keys; only the example is committed
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# private documents (never pushed)
+PRIVATE_EXPLAINER.md
+SUBMISSION_EMAIL.md
+
+# working notes and research scratch
+/.work/
+
+# assignment inputs kept locally (the CSV is copied verbatim to data/raw/)
+/*.pdf
+/SpendOptix inventory sample.csv
+
+# os / logs
+.DS_Store
+Thumbs.db
+*.log

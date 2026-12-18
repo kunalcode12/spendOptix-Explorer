@@ -1,0 +1,63 @@
+{
+  "id": "eenadu",
+  "name": "Eenadu",
+  "aliases": ["eenadu.net", "Eenadu News Official app", "Eenadu Digital"],
+  "about": "The digital edition of the Telugu daily Eenadu: Telugu news with Andhra Pradesh and Telangana state and district sections, videos and an e-paper.",
+  "owner": { "value": "Ushodaya Enterprises Pvt Ltd (Ramoji Group), Hyderabad, India", "refs": ["G6-F49", "G6-F52", "G6-F53"] },
+  "relevance": {
+    "value": "Indian",
+    "reason": "Indian owner; Telugu news for Andhra Pradesh and Telangana. 27.8% of visits come from the US (Telugu diaspora).",
+    "refs": ["G6-F47", "G6-F48", "G6-F49"]
+  },
+  "surfaces": [
+    {
+      "row": 29,
+      "environment": "Web/mWeb",
+      "environmentNote": "The CSV row is the website.",
+      "platforms": ["Web"],
+      "media": ["Display"],
+      "mediaNote": "A reseller sells banners, article placements and roadblocks for the app and website. Its video pages play YouTube embeds, whose ads YouTube sells, so Video is not listed.",
+      "refs": ["G6-F47", "G6-F50", "A1-F6"],
+      "mau": {
+        "verdict": "questioned",
+        "reference": 18170000,
+        "referenceLabel": "Semrush, Nov 2026: 18.17M visits from India (30.92M worldwide)",
+        "refs": ["G6-F48", "P1-E6"],
+        "note": "The CSV's 20M monthly users is above the monthly India visits; no panel figure exists."
+      }
+    }
+  ],
+  "languages": [{ "language": "Telugu", "depth": "core", "refs": ["G6-F47", "P1-E5"] }],
+  "unclearLanguages": [],
+  "otherLanguages": [],
+  "categories": [
+    { "category": "News", "role": "primary", "refs": ["G6-F47", "G6-F49"] },
+    { "category": "Regional", "role": "secondary", "refs": ["G6-F47"], "note": "Its main language is Telugu." }
+  ],
+  "footprint": {
+    "national": false,
+    "states": ["Andhra Pradesh", "Telangana"],
+    "refs": ["G6-F47", "G6-F49", "P1-E5"],
+    "note": "Extra sections for Tamil Nadu, Karnataka, Odisha, Delhi and Mumbai serve Telugu readers outside the two states."
+  },
+  "affinities": [{ "affinity": "News followers", "refs": ["G6-F47"] }],
+  "evidence": {
+    "gender": { "male": 0.8, "refs": ["G6-F51"], "label": "Reseller (The Media Ant): 80% male / 20% female" },
+    "age": {
+      "bands": [
+        { "from": 12, "to": 15, "pct": 1 },
+        { "from": 16, "to": 19, "pct": 14 },
+        { "from": 20, "to": 29, "pct": 48 },
+        { "from": 30, "to": 39, "pct": 20 },
+        { "from": 40, "to": 49, "pct": 8 },
+        { "from": 50, "to": 64, "pct": 9 }
+      ],
+      "refs": ["G6-F51"],
+      "label": "Reseller (The Media Ant) age bands 12–15 … 50+, converted to the brief's bands assuming even spread within each band"
+    }
+  },
+  "flags": [
+    { "kind": "mau", "label": "Users figure questioned", "detail": "20M monthly users is above Semrush's 18.17M monthly India visits (Nov 2026). Kept as given, confidence Low." }
+  ],
+  "related": []
+}

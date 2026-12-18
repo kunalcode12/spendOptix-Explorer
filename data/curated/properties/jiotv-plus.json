@@ -1,0 +1,88 @@
+{
+  "id": "jiotv-plus",
+  "name": "JioTV+",
+  "aliases": ["JioTV+: LiveTV & OTTs", "Jiotv+"],
+  "about": "Jio's TV-only aggregator of live TV (800+ channels) and 15+ OTT apps under one login, for JioFiber and JioAirFiber homes. Preinstalled on the Jio Set-Top Box and sold as a smart-TV app. Not the same as the mobile JioTV app.",
+  "owner": { "value": "Jio Platforms Limited (Reliance), India", "refs": ["G1-F25"] },
+  "relevance": {
+    "value": "Indian",
+    "reason": "Needs an Indian JioFiber/JioAirFiber plan; aggregates Indian OTT apps and Indian live channels.",
+    "refs": ["G1-F23", "G1-F28"]
+  },
+  "surfaces": [
+    {
+      "row": 6,
+      "environment": "CTV",
+      "environmentNote": "The CSV says OTT, but Jio says JioTV+ can be used only on a TV and mobile is not a supported device. Row 6 is the Android TV app.",
+      "environmentCorrected": true,
+      "platforms": ["CTV/Smart TV"],
+      "media": ["Video"],
+      "mediaNote": "Live TV and OTT video. Display not verified.",
+      "refs": ["G1-F22", "G1-F24", "G1-F26"],
+      "mau": {
+        "verdict": "unverifiable",
+        "reference": null,
+        "referenceLabel": "Jio publishes no JioTV+ user figure",
+        "refs": ["G1-F26", "G1-F33"],
+        "note": "A reseller claims 17.3M Jio STB households (secondary, households not users); the Android TV app shows 3.8M installs."
+      }
+    },
+    {
+      "row": 13,
+      "environment": "CTV",
+      "environmentNote": "The same TV app, listed again under CTV.",
+      "platforms": ["CTV/Smart TV"],
+      "media": ["Video"],
+      "mediaNote": "Video. Ad presence is ambiguous: the App Store says Contains Advertising.",
+      "refs": ["G1-F25", "G1-F26"],
+      "mau": {
+        "verdict": "unverifiable",
+        "reference": null,
+        "referenceLabel": "Jio publishes no JioTV+ user figure",
+        "refs": ["G1-F33"],
+        "note": "Same 18M as row 6: likely the same users counted twice."
+      }
+    }
+  ],
+  "languages": [
+    { "language": "Hindi", "depth": "core", "refs": ["G1-F28"] },
+    { "language": "English", "depth": "core", "refs": ["G1-F22", "G1-F23"] },
+    { "language": "Tamil", "depth": "core", "refs": ["G1-F28"] },
+    { "language": "Telugu", "depth": "core", "refs": ["G1-F28"] },
+    { "language": "Kannada", "depth": "core", "refs": ["G1-F28"] },
+    { "language": "Malayalam", "depth": "core", "refs": ["G1-F28"] },
+    { "language": "Bengali", "depth": "core", "refs": ["G1-F28"] },
+    { "language": "Marathi", "depth": "core", "refs": ["G1-F28"] }
+  ],
+  "unclearLanguages": [
+    { "language": "Gujarati", "note": "JioTV+ claims 15+ languages without a list; only the separate mobile JioTV app lists Gujarati, Punjabi and Odia channels." },
+    { "language": "Punjabi", "note": "Same: not verified for JioTV+." },
+    { "language": "Odia", "note": "Same: not verified for JioTV+." }
+  ],
+  "otherLanguages": [],
+  "categories": [
+    { "category": "Entertainment", "role": "primary", "refs": ["G1-F22", "G1-F23"] },
+    { "category": "Sports", "role": "secondary", "refs": ["G1-F25", "G1-F28"], "note": "Dedicated Sports section; Star Sports channels." },
+    { "category": "News", "role": "secondary", "refs": ["G1-F28"], "note": "Live news channels." },
+    { "category": "Music", "role": "secondary", "refs": ["G1-F22", "G1-F28"], "note": "Music channels and category." },
+    { "category": "Kids", "role": "secondary", "refs": ["G1-F22", "G1-F25"], "note": "Kids section." }
+  ],
+  "footprint": { "national": true, "states": [], "refs": ["G1-F23", "G1-F24"], "note": "National, within JioFiber/JioAirFiber service areas." },
+  "affinities": [
+    { "affinity": "Sports fans", "refs": ["G1-F22", "G1-F25"] },
+    { "affinity": "News followers", "refs": ["G1-F28"] },
+    { "affinity": "Music lovers", "refs": ["G1-F28"] },
+    { "affinity": "Young parents", "refs": ["G1-F22"] },
+    { "affinity": "Movie buffs", "refs": ["G1-F22"] },
+    { "affinity": "Drama & serial viewers", "refs": ["G1-F22"] }
+  ],
+  "evidence": {},
+  "flags": [
+    { "kind": "merged", "label": "Listed twice with different CPMs", "detail": "Rows 6 (₹155) and 13 (₹165) are the same TV app with the same 18M users. Kept as two screens of one property; reach never adds them." },
+    { "kind": "environment", "label": "Row 6 environment corrected", "detail": "The CSV lists row 6 as OTT, but JioTV+ runs only on TVs, so it is treated as CTV." }
+  ],
+  "related": [
+    { "id": "jio-set-top-box", "note": "JioTV+ is the Jio Set-Top Box's preinstalled app, so the two inventories overlap." },
+    { "id": "jiohotstar", "note": "Aggregates JioHotstar among its OTT apps." }
+  ]
+}

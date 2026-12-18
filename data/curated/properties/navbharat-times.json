@@ -1,0 +1,52 @@
+{
+  "id": "navbharat-times",
+  "name": "Navbharat Times",
+  "aliases": ["navbharattimes.indiatimes.com", "NBT", "NavbharatTimes.com", "Navbharat Times - Hindi News", "NBT Local & Public Hindi News"],
+  "about": "The Hindi news website of the Navbharat Times daily (Times Group), with news from 200+ Indian cities. Not the same as the Times Now Navbharat TV brand.",
+  "owner": { "value": "Bennett, Coleman & Co. Ltd (The Times Group), Mumbai, India; apps by Times Internet", "refs": ["G5-F1", "G5-F4", "G5-F5"] },
+  "relevance": {
+    "value": "Indian",
+    "reason": "Indian owner; Hindi news from 200+ Indian cities; listed on an Indian ad marketplace.",
+    "refs": ["G5-F3", "G5-F4", "G5-F5"]
+  },
+  "surfaces": [
+    {
+      "row": 24,
+      "environment": "Web/mWeb",
+      "environmentNote": "The CSV row is the website domain.",
+      "platforms": ["Web"],
+      "media": ["Display"],
+      "mediaNote": "The companion apps are fully ad-funded and NBT is listed on an Indian ad marketplace. Web slots and a web video section could not be checked (site blocks automated reading), so Video is not claimed.",
+      "mediaInferred": true,
+      "refs": ["G5-F3", "G5-F5"],
+      "mau": {
+        "verdict": "corroborated",
+        "reference": 56730000,
+        "referenceLabel": "Comscore, Apr 2024: 56.73M unique visitors (cited by News18 Hindi)",
+        "refs": ["G5-F6", "G5-F7"],
+        "note": "The CSV's 40M is 0.71x the Comscore figure, inside the 0.5–2x band."
+      }
+    }
+  ],
+  "languages": [{ "language": "Hindi", "depth": "core", "refs": ["G5-F1", "G5-F4", "G5-F5"] }],
+  "unclearLanguages": [],
+  "otherLanguages": [],
+  "categories": [{ "category": "News", "role": "primary", "refs": ["G5-F1", "G5-F4"] }],
+  "categoryNotes": "Sports, entertainment, lifestyle and city news are sections of a news site, so they appear as affinities, not categories. Not Regional: its language is Hindi.",
+  "footprint": {
+    "national": true,
+    "states": [],
+    "refs": ["G5-F2", "G5-F4", "G5-F5"],
+    "note": "National Hindi news covering 200+ cities, including Mumbai, Hyderabad, Kolkata and Chennai; print editions in Delhi, Mumbai, Lucknow and Kanpur."
+  },
+  "affinities": [
+    { "affinity": "Cricket fans", "refs": ["G5-F5"], "note": "Live scores and ball-by-ball commentary." },
+    { "affinity": "Sports fans", "refs": ["G5-F5"] },
+    { "affinity": "News followers", "refs": ["G5-F4"] },
+    { "affinity": "Movie buffs", "refs": ["G5-F4"], "note": "Bollywood section." },
+    { "affinity": "Tech & gadget enthusiasts", "refs": ["G5-F4"] }
+  ],
+  "evidence": {},
+  "flags": [],
+  "related": [{ "id": "cricbuzz", "note": "Sister Times Internet property." }]
+}

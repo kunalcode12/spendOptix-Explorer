@@ -1,0 +1,45 @@
+{
+  "id": "browsehere",
+  "name": "BrowseHere (TCL TV browser)",
+  "aliases": ["Browser TV Web - BrowseHere", "TV Web Browser - BrowseHere", "BrowseHere"],
+  "about": "TCL's web browser for TCL Google TV and Android TV sets. A utility, not a content property: it plays web video but has no catalogue; its home page shows a news feed.",
+  "owner": { "value": "TCL Group", "refs": ["G3-browsehere-F2"] },
+  "relevance": {
+    "value": "India presence not verified",
+    "reason": "Neither the store mirror nor TCL's support page mentions India, and availability on Indian TCL TVs was not verified.",
+    "refs": ["G3-browsehere-F1", "G3-browsehere-F2"]
+  },
+  "surfaces": [
+    {
+      "row": 14,
+      "environment": "CTV",
+      "environmentNote": "Runs on TCL Google TV/Android TV screens.",
+      "platforms": ["CTV/Smart TV"],
+      "media": [],
+      "mediaNote": "No ad inventory evidenced: it only plays third-party web video, and the store lists \"Ads: No\". So it matches no media-type filter.",
+      "refs": ["G3-browsehere-F1", "G3-browsehere-F2"],
+      "mau": {
+        "verdict": "unverifiable",
+        "reference": null,
+        "referenceLabel": "No India figure; appgoblin models about 4.1M monthly users worldwide",
+        "refs": ["G3-browsehere-F2"],
+        "note": "The CSV's 3M matches no source."
+      }
+    }
+  ],
+  "languages": [],
+  "unclearLanguages": [{ "language": "All", "note": "A browser has no language catalogue." }],
+  "otherLanguages": [],
+  "categories": [
+    { "category": "Utilities", "role": "primary", "refs": ["G3-browsehere-F1", "G3-browsehere-F2"] },
+    { "category": "News", "role": "secondary", "refs": ["G3-browsehere-F2"], "note": "Home-page news feed." }
+  ],
+  "footprint": { "national": false, "states": [], "refs": [], "unknown": true, "note": "Not verified." },
+  "affinities": [{ "affinity": "News followers", "refs": ["G3-browsehere-F2"] }],
+  "evidence": {},
+  "flags": [
+    { "kind": "foreign", "label": "India presence not verified", "detail": "Hidden by default." },
+    { "kind": "naming", "label": "A utility, not media", "detail": "A TV web browser with no ad inventory of its own; its CPM cannot buy a defined audience." }
+  ],
+  "related": [{ "id": "tcl-channel", "note": "Same developer (TCL Group)." }]
+}

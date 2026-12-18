@@ -1,0 +1,52 @@
+{
+  "id": "jagran",
+  "name": "Jagran",
+  "aliases": ["jagran.com", "Dainik Jagran", "Jagran.com", "Jagran Hindi News & Epaper App", "JNM"],
+  "about": "The Hindi news website of the Dainik Jagran daily, run by Jagran New Media, the digital division of Jagran Prakashan. Sister sites (TheDailyJagran, JagranJosh, HerZindagi) are separate domains and not part of this row.",
+  "owner": { "value": "Jagran Prakashan Ltd (listed), Kanpur, India", "refs": ["G5-F20", "G5-F22", "G5-F37"] },
+  "relevance": {
+    "value": "Indian",
+    "reason": "Indian owner; 96.5% of visits from India; Hindi news from 400+ cities and states.",
+    "refs": ["G5-F23", "G5-F37"]
+  },
+  "surfaces": [
+    {
+      "row": 28,
+      "environment": "Web/mWeb",
+      "environmentNote": "The CSV row is the website domain.",
+      "platforms": ["Web"],
+      "media": ["Display"],
+      "mediaNote": "Both apps are fully ad-funded. Web slots and video could not be checked (site blocks automated reading), so Video is not claimed.",
+      "mediaInferred": true,
+      "refs": ["G5-F22", "G5-F37"],
+      "mau": {
+        "verdict": "plausible",
+        "reference": 67730000,
+        "referenceLabel": "Semrush, Nov 2026: 67.73M visits from India (visits, not users)",
+        "refs": ["G5-F23", "G5-F24", "G5-F25"],
+        "note": "The CSV's 50M is below the India visits and below Jagran New Media's 82.1M network unique visitors (Comscore 2024); no jagran.com-only panel figure was found."
+      }
+    }
+  ],
+  "languages": [{ "language": "Hindi", "depth": "core", "refs": ["G5-F20", "G5-F22", "G5-F37"] }],
+  "unclearLanguages": [{ "language": "English", "note": "The app offers English, but English news sits on the separate TheDailyJagran.com; an English section on jagran.com was not verified." }],
+  "otherLanguages": [],
+  "categories": [{ "category": "News", "role": "primary", "refs": ["G5-F20", "G5-F22"] }],
+  "categoryNotes": "Sports, business, tech & auto and astrology are sections of a news site, so they appear as affinities. Education sits on the separate JagranJosh domain.",
+  "footprint": {
+    "national": true,
+    "states": [],
+    "refs": ["G5-F20", "G5-F22", "G5-F37"],
+    "note": "National Hindi news (the app covers 16 states); print is strongest in UP, Bihar, Jharkhand, Uttarakhand, Delhi, Haryana, Punjab, HP, J&K, MP and West Bengal."
+  },
+  "affinities": [
+    { "affinity": "Sports fans", "refs": ["G5-F22"], "note": "Cricket & Sports section." },
+    { "affinity": "Business & finance followers", "refs": ["G5-F22", "G5-F37"] },
+    { "affinity": "Tech & gadget enthusiasts", "refs": ["G5-F22"] },
+    { "affinity": "Auto intenders", "refs": ["G5-F22"] },
+    { "affinity": "News followers", "refs": ["G5-F22", "G5-F37"] }
+  ],
+  "evidence": {},
+  "flags": [],
+  "related": []
+}

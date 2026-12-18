@@ -1,0 +1,52 @@
+{
+  "id": "live-hindustan",
+  "name": "Live Hindustan",
+  "aliases": ["livehindustan.com", "LiveHindustan.com", "Hindustan", "Hindustan: Live News In Hindi", "Hindustan: Hindi News, ePaper"],
+  "about": "The Hindi news website of the Hindustan daily (HT Media group), strongest in Bihar, Jharkhand, Uttar Pradesh, Uttarakhand, Delhi and Haryana. Not the same as Hindustan Times (English).",
+  "owner": { "value": "HT Media Ltd (published by Hindustan Media Ventures Ltd), New Delhi, India", "refs": ["G5-F13", "G5-F15", "G5-F16"] },
+  "relevance": {
+    "value": "Indian",
+    "reason": "Indian owner; Hindi state and city news for Bihar, UP, Delhi NCR, MP and Rajasthan.",
+    "refs": ["G5-F15", "G5-F16"]
+  },
+  "surfaces": [
+    {
+      "row": 27,
+      "environment": "Web/mWeb",
+      "environmentNote": "The CSV row is the website domain.",
+      "platforms": ["Web"],
+      "media": ["Display"],
+      "mediaNote": "The apps are ad-funded and a reseller sells web banners (728x90, 300x250, skins). The reseller's video claims are unsourced and partly about YouTube, so Video is not claimed.",
+      "refs": ["G5-F15", "G5-F16", "G5-F36"],
+      "mau": {
+        "verdict": "corroborated",
+        "reference": 51200000,
+        "referenceLabel": "Comscore MMX, Nov 2024: 51.2M unique users incl. social (cited by ABP)",
+        "refs": ["G5-F17"],
+        "note": "The CSV's 45M is 0.88x the Comscore figure."
+      }
+    }
+  ],
+  "languages": [{ "language": "Hindi", "depth": "core", "refs": ["G5-F13", "G5-F15", "G5-F16"] }],
+  "unclearLanguages": [],
+  "otherLanguages": [],
+  "categories": [{ "category": "News", "role": "primary", "refs": ["G5-F13", "G5-F15"] }],
+  "categoryNotes": "Business, sports, entertainment and astrology are sections of a news site, so they appear as affinities. Not Regional: its language is Hindi.",
+  "footprint": {
+    "national": false,
+    "states": ["Bihar", "Jharkhand", "Uttar Pradesh", "Uttarakhand", "Delhi", "Haryana"],
+    "refs": ["G5-F13", "G5-F15", "G5-F36"],
+    "note": "Home states from its 21 print editions and a vendor's list of core states; the app also has MP, Rajasthan, Maharashtra and South sections."
+  },
+  "affinities": [
+    { "affinity": "Cricket fans", "refs": ["G5-F15"], "note": "Live IPL match updates." },
+    { "affinity": "Business & finance followers", "refs": ["G5-F15", "G5-F16"] },
+    { "affinity": "News followers", "refs": ["G5-F16"] },
+    { "affinity": "Movie buffs", "refs": ["G5-F15"], "note": "Bollywood section." }
+  ],
+  "evidence": {
+    "gender": { "male": 0.77, "refs": ["G5-F36"], "label": "Ad vendor claim, unsourced: about 77% male" }
+  },
+  "flags": [],
+  "related": [{ "id": "hindustan-times", "note": "Same group (HT Media); different language and audience." }]
+}

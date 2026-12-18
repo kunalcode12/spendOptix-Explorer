@@ -1,0 +1,44 @@
+{
+  "id": "viki",
+  "name": "Viki",
+  "aliases": ["Viki: Asian Dramas & Movies", "Rakuten Viki", "Viki: Asian Dramas, Movies, TV"],
+  "about": "Rakuten Viki streams Korean, Chinese, Taiwanese, Japanese and Thai dramas, films and variety shows with community subtitles; free with ads or paid Viki Pass.",
+  "owner": { "value": "Rakuten Group (Japan); Viki, Inc., San Mateo, USA", "refs": ["G4-F22", "G4-F23", "G4-F26", "G4-F40"] },
+  "relevance": {
+    "value": "Foreign-focused",
+    "reason": "A US/Japan-owned Asian-drama catalogue. It sells to Indian users in INR, but has no Indian content and Indian languages only as subtitles.",
+    "refs": ["G4-F25", "G4-F27", "G4-F28", "G4-F29", "G4-F31"]
+  },
+  "surfaces": [
+    {
+      "row": 5,
+      "environment": "OTT",
+      "environmentNote": "A video-streaming catalogue app.",
+      "platforms": ["Android", "iOS", "Web"],
+      "media": ["Video"],
+      "mediaNote": "Free tier with pre-roll and mid-roll video ads. Display not evidenced.",
+      "refs": ["G4-F26", "G4-F30", "G4-F34", "G4-F37", "G4-F40"],
+      "mau": {
+        "verdict": "unverifiable",
+        "reference": null,
+        "referenceLabel": "Only worldwide figures (70M+ users, 2024; Wikipedia)",
+        "refs": ["G4-F24", "G4-F26"],
+        "note": "No India figure was found."
+      }
+    }
+  ],
+  "languages": [],
+  "unclearLanguages": [{ "language": "All", "note": "Indian languages appear only as subtitles, which do not count." }],
+  "otherLanguages": [],
+  "foreignLanguages": ["Korean", "Mandarin Chinese", "Japanese", "Thai"],
+  "categories": [{ "category": "Entertainment", "role": "primary", "refs": ["G4-F26"] }],
+  "footprint": { "national": true, "states": [], "refs": ["G4-F27", "G4-F31"], "note": "Available nationally through app stores with INR pricing." },
+  "affinities": [
+    { "affinity": "Drama & serial viewers", "refs": ["G4-F25", "G4-F28"] },
+    { "affinity": "Movie buffs", "refs": ["G4-F28"] },
+    { "affinity": "Music lovers", "refs": ["G4-F28"] }
+  ],
+  "evidence": {},
+  "flags": [{ "kind": "foreign", "label": "Foreign-focused", "detail": "Hidden by default: Asian dramas with Indian languages only as subtitles." }],
+  "related": []
+}

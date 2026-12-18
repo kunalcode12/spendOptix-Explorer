@@ -1,0 +1,58 @@
+{
+  "id": "xiaomi-tv-plus",
+  "name": "Xiaomi TV+",
+  "aliases": ["Xiaomi TV+: Watch Live TV"],
+  "about": "Xiaomi's free live-TV (FAST-style) app for Xiaomi smart TVs, boxes and sticks, built into Xiaomi's Indian TVs with 200+ free live channels. Its India listing names Hindi news channels (ABP News, Zee News, India TV News) and TV9; the rest of the India line-up could not be verified.",
+  "owner": { "value": "Xiaomi (developer XIAOMI SINGAPORE PTE. LTD.)", "refs": ["A1-F7", "G3-xiaomi-tv-plus-F1"] },
+  "relevance": {
+    "value": "Global, localised for India",
+    "reason": "A global Xiaomi service whose India listing names Indian news channels, and on which Xiaomi India sells ads (\"smart ad solutions across PatchWall & Xiaomi TV+\").",
+    "refs": ["A1-F7", "A1-F8", "G3-xiaomi-tv-plus-F2", "G3-xiaomi-tv-plus-F3"]
+  },
+  "surfaces": [
+    {
+      "row": 17,
+      "environment": "CTV",
+      "environmentNote": "A live-TV app on Xiaomi smart TVs (Android TV/Google TV).",
+      "platforms": ["CTV/Smart TV"],
+      "media": ["Video"],
+      "mediaNote": "Ad-supported live channels, and Xiaomi India sells ads on it. The ad format is not stated, so Video rests on the live-video catalogue. Display not evidenced.",
+      "refs": ["A1-F7", "A1-F8", "G3-xiaomi-tv-plus-F1", "G3-xiaomi-tv-plus-F2"],
+      "mau": {
+        "verdict": "questioned",
+        "reference": 2300000,
+        "referenceLabel": "appgoblin model: about 2.3M monthly users worldwide (secondary estimate)",
+        "refs": ["G3-xiaomi-tv-plus-F1"],
+        "note": "The CSV's India figure (5,846,400) is 2.5x a third-party worldwide estimate and is suspiciously precise. No India figure was found."
+      }
+    }
+  ],
+  "languages": [
+    { "language": "Hindi", "depth": "core", "refs": ["A1-F7"], "note": "ABP News, Zee News and India TV News, named in its India listing, are Hindi news channels." }
+  ],
+  "languagesIncomplete": "Only Hindi could be verified: TV9 runs channels in several languages, and the English and regional line-up could not be opened (mi.com returned 403).",
+  "unclearLanguages": [
+    { "language": "English", "note": "English channels (Bloomberg, Euronews, Reuters, TED) are named only for the global app; the India line-up could not be opened." },
+    { "language": "Regional", "note": "TV9 has Telugu, Kannada, Marathi, Gujarati and Bengali channels; which of them Xiaomi TV+ carries in India is not verified." }
+  ],
+  "otherLanguages": [],
+  "categories": [
+    { "category": "Entertainment", "role": "primary", "refs": ["G3-xiaomi-tv-plus-F1", "A1-F7"] },
+    { "category": "News", "role": "secondary", "refs": ["A1-F7", "G3-xiaomi-tv-plus-F1"], "note": "Its India listing names four Indian news channels." },
+    { "category": "Sports", "role": "secondary", "refs": ["A1-F7", "G3-xiaomi-tv-plus-F1"], "note": "Named as a channel genre in the listing; no sports channel was named." },
+    { "category": "Kids", "role": "secondary", "refs": ["A1-F7", "G3-xiaomi-tv-plus-F1"], "note": "Named as a channel genre in the listing; no kids channel was named." }
+  ],
+  "footprint": { "national": true, "states": [], "refs": ["G3-xiaomi-tv-plus-F2", "G3-xiaomi-tv-plus-F3"], "note": "Sold with Xiaomi smart TVs across India." },
+  "affinities": [{ "affinity": "News followers", "refs": ["A1-F7", "G3-xiaomi-tv-plus-F1"] }],
+  "evidence": {},
+  "flags": [
+    { "kind": "localised", "label": "Global service, localised for India", "detail": "Xiaomi runs TV+ worldwide; the India edition carries Indian news channels and Xiaomi India sells ads on it." },
+    {
+      "kind": "language",
+      "label": "Only Hindi verified",
+      "detail": "Xiaomi TV+ matches a Hindi filter, but only the Hindi share of a typical CTV audience is counted as Hindi; the rest stays \"not verified\" and matches no language filter."
+    },
+    { "kind": "mau", "label": "Users figure questioned", "detail": "5,846,400 is suspiciously precise and is 2.5x a third-party worldwide estimate." }
+  ],
+  "related": []
+}

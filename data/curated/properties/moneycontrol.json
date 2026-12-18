@@ -1,0 +1,51 @@
+{
+  "id": "moneycontrol",
+  "name": "Moneycontrol",
+  "aliases": ["moneycontrol.com", "Moneycontrol - Markets & News", "Moneycontrol Pro", "MC SuperPro"],
+  "about": "Business, markets and personal-finance news portal with market data, portfolio tools and a paid tier (Moneycontrol Pro). Part of Network18. The unrelated \"Hindi Money Control\" app is not this property.",
+  "owner": { "value": "Network18 Media & Investments Ltd (Reliance group), India", "refs": ["G6-F1", "G6-F2", "G6-F3"] },
+  "relevance": {
+    "value": "Indian",
+    "reason": "Indian owner; INR pricing; live streams of Indian business channels; 87.5% of visits from India.",
+    "refs": ["G6-F4", "G6-F5", "G6-F6"]
+  },
+  "surfaces": [
+    {
+      "row": 21,
+      "environment": "Web/mWeb",
+      "environmentNote": "The CSV row is the website moneycontrol.com.",
+      "platforms": ["Web"],
+      "media": ["Display", "Video"],
+      "mediaNote": "A reseller sells banner, roadblock and video inventory; the app streams CNBC channels live. A web video section could not be checked (site blocks automated reading).",
+      "refs": ["G6-F5", "G6-F6", "G6-F12"],
+      "mau": {
+        "verdict": "corroborated",
+        "reference": 63800000,
+        "referenceLabel": "Comscore, Feb 2026: 63.8M unique visitors (business news)",
+        "refs": ["G6-F8", "G6-F9", "G6-F10"],
+        "note": "The CSV's 44.86M is 0.70x the Feb-2026 figure. It matches a March-2026 headline that could not be opened, so that match is not verified."
+      }
+    }
+  ],
+  "languages": [
+    { "language": "English", "depth": "core", "refs": ["G6-F4", "G6-F13"] },
+    { "language": "Hindi", "depth": "full", "refs": ["G6-F15", "G6-F5"], "note": "Moneycontrol Hindi edition; CNBC Awaaz streamed live in the app." },
+    { "language": "Gujarati", "depth": "partial", "refs": ["G6-F5"], "note": "Only the live CNBC Bajar stream." }
+  ],
+  "unclearLanguages": [],
+  "otherLanguages": [],
+  "categories": [
+    { "category": "Finance", "role": "primary", "refs": ["G6-F4", "G6-F6"] },
+    { "category": "News", "role": "secondary", "refs": ["G6-F7", "G6-F8", "G6-F9"], "note": "Comscore ranks it in business news." }
+  ],
+  "footprint": { "national": true, "states": [], "refs": ["G6-F6"] },
+  "affinities": [
+    { "affinity": "Business & finance followers", "refs": ["G6-F4", "G6-F11"] },
+    { "affinity": "News followers", "refs": ["G6-F8", "G6-F9"] }
+  ],
+  "evidence": {
+    "gender": { "male": 0.7, "refs": ["G6-F13"], "label": "Reseller (The Media Ant): 70% male / 30% female" }
+  },
+  "flags": [],
+  "related": []
+}

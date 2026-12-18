@@ -1,0 +1,51 @@
+{
+  "id": "movieark",
+  "name": "MovieArk",
+  "aliases": ["MovieArk: Stream Movies & Live", "MovieArk: Stream Movies & TV"],
+  "about": "A free, ad-supported app for Android TV and Google TV with 3,000+ movies and shows and 200+ live channels: mostly American titles and sport, plus Spanish TV. No India content was found.",
+  "owner": { "value": "FFALCON Overseas Marketing Limited (TCL), shown on Google Play as FALCON GLOBAL TECH", "refs": ["A1-F1", "G3-movieark-F1"] },
+  "relevance": {
+    "value": "India presence not verified",
+    "reason": "A TCL TV app whose catalogue is American (Paramount, Disney, NFL, NBA) plus Spanish TV. Nothing shows it is offered or sold in India.",
+    "refs": ["A1-F1", "G3-movieark-F1"]
+  },
+  "surfaces": [
+    {
+      "row": 20,
+      "environment": "CTV",
+      "environmentNote": "An Android TV and Google TV app: its Play listing names the TVs, boxes and sticks it runs on.",
+      "platforms": ["CTV/Smart TV"],
+      "media": ["Video"],
+      "mediaNote": "An ad-supported video catalogue and live channels (\"Contains ads\"). Display not evidenced.",
+      "refs": ["A1-F1", "G3-movieark-F1"],
+      "mau": {
+        "verdict": "unverifiable",
+        "reference": null,
+        "referenceLabel": "No user or install figure found",
+        "refs": ["G3-movieark-F1"],
+        "note": "The CSV's 1,245,600 is suspiciously precise and matches no source."
+      }
+    }
+  ],
+  "languages": [
+    { "language": "English", "depth": "core", "refs": ["A1-F1", "G3-movieark-F1"], "note": "American films, shows and live channels." }
+  ],
+  "unclearLanguages": [],
+  "otherLanguages": [],
+  "foreignLanguages": ["Spanish"],
+  "categories": [
+    { "category": "Entertainment", "role": "primary", "refs": ["A1-F1", "G3-movieark-F1"] },
+    { "category": "News", "role": "secondary", "refs": ["G3-movieark-F1"], "note": "Bloomberg TV+ live channel." }
+  ],
+  "footprint": { "national": false, "states": [], "refs": [], "unknown": true, "note": "Not verified." },
+  "affinities": [
+    { "affinity": "Movie buffs", "refs": ["A1-F1", "G3-movieark-F1"] },
+    { "affinity": "News followers", "refs": ["G3-movieark-F1"] },
+    { "affinity": "Business & finance followers", "refs": ["G3-movieark-F1"] }
+  ],
+  "evidence": {},
+  "flags": [
+    { "kind": "foreign", "label": "India presence not verified", "detail": "Hidden by default: an American catalogue with Spanish TV, and no evidence it is offered or sold in India." }
+  ],
+  "related": []
+}

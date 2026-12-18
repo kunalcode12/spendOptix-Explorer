@@ -1,0 +1,53 @@
+{
+  "name": "spendoptix-inventory-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Inventory explorer for Indian OTT, CTV, app and web ad inventory, built from a 30-row sample with documented, sourced heuristics.",
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "go": "npm install && npm run build && npm run start",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "data": "tsx scripts/build-data.ts",
+    "data:check": "tsx scripts/build-data.ts --check",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "scan:secrets": "tsx scripts/scan-secrets.ts",
+    "verify": "npm run typecheck && npm run lint && npm run data:check && npm run test && npm run build && npm run test:e2e && npm run scan:secrets"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "clsx": "2.1.1",
+    "cmdk": "1.1.1",
+    "docx": "9.17.0",
+    "jspdf": "4.2.1",
+    "jspdf-autotable": "5.0.9",
+    "lucide-react": "1.94.0",
+    "minisearch": "7.2.0",
+    "next": "16.5.3",
+    "radix-ui": "1.9.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.0",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.3",
+    "fast-check": "5.0.1",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.16",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}

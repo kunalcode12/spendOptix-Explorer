@@ -1,0 +1,432 @@
+{
+  "auditor": "pipeline (frozen at audit time)",
+  "date": "2026-12-17",
+  "properties": [
+    {
+      "key": "viki",
+      "rows": [
+        {
+          "csvRow": 5,
+          "environment": "OTT",
+          "platforms": [
+            "Android",
+            "iOS",
+            "Web"
+          ],
+          "mediaTypes": [
+            "Video"
+          ],
+          "sources": []
+        }
+      ],
+      "languages": [],
+      "primaryCategory": "Entertainment",
+      "secondaryCategories": [],
+      "footprint": {
+        "national": true,
+        "states": [],
+        "unclear": false
+      },
+      "relevance": "Foreign-focused",
+      "unverified": [],
+      "sources": []
+    },
+    {
+      "key": "movieark",
+      "rows": [
+        {
+          "csvRow": 20,
+          "environment": "CTV",
+          "platforms": [
+            "CTV/Smart TV"
+          ],
+          "mediaTypes": [
+            "Video"
+          ],
+          "sources": []
+        }
+      ],
+      "languages": [],
+      "primaryCategory": "Entertainment",
+      "secondaryCategories": [
+        "News"
+      ],
+      "footprint": {
+        "national": false,
+        "states": [],
+        "unclear": true
+      },
+      "relevance": "Foreign-focused",
+      "unverified": [],
+      "sources": []
+    },
+    {
+      "key": "dramabox",
+      "rows": [
+        {
+          "csvRow": 2,
+          "environment": "OTT",
+          "platforms": [
+            "Android",
+            "iOS"
+          ],
+          "mediaTypes": [
+            "Video"
+          ],
+          "sources": []
+        }
+      ],
+      "languages": [],
+      "primaryCategory": "Entertainment",
+      "secondaryCategories": [],
+      "footprint": {
+        "national": true,
+        "states": [],
+        "unclear": false
+      },
+      "relevance": "Foreign-focused",
+      "unverified": [],
+      "sources": []
+    },
+    {
+      "key": "moneycontrol",
+      "rows": [
+        {
+          "csvRow": 21,
+          "environment": "Web/mWeb",
+          "platforms": [
+            "Web"
+          ],
+          "mediaTypes": [
+            "Display",
+            "Video"
+          ],
+          "sources": []
+        }
+      ],
+      "languages": [
+        "English",
+        "Hindi",
+        "Gujarati"
+      ],
+      "primaryCategory": "Finance",
+      "secondaryCategories": [
+        "News"
+      ],
+      "footprint": {
+        "national": true,
+        "states": [],
+        "unclear": false
+      },
+      "relevance": "Indian",
+      "unverified": [],
+      "sources": []
+    },
+    {
+      "key": "browsehere",
+      "rows": [
+        {
+          "csvRow": 14,
+          "environment": "CTV",
+          "platforms": [
+            "CTV/Smart TV"
+          ],
+          "mediaTypes": [],
+          "sources": []
+        }
+      ],
+      "languages": [],
+      "primaryCategory": "Utilities",
+      "secondaryCategories": [
+        "News"
+      ],
+      "footprint": {
+        "national": false,
+        "states": [],
+        "unclear": true
+      },
+      "relevance": "India presence not verified",
+      "unverified": [],
+      "sources": []
+    },
+    {
+      "key": "soda-reels",
+      "rows": [
+        {
+          "csvRow": 9,
+          "environment": "OTT",
+          "platforms": [
+            "Android"
+          ],
+          "mediaTypes": [
+            "Video"
+          ],
+          "sources": []
+        }
+      ],
+      "languages": [],
+      "primaryCategory": "Entertainment",
+      "secondaryCategories": [],
+      "footprint": {
+        "national": false,
+        "states": [],
+        "unclear": true
+      },
+      "relevance": "Foreign-focused",
+      "unverified": [],
+      "sources": []
+    },
+    {
+      "key": "samsung-tv-plus",
+      "rows": [
+        {
+          "csvRow": 18,
+          "environment": "CTV",
+          "platforms": [
+            "CTV/Smart TV"
+          ],
+          "mediaTypes": [
+            "Video"
+          ],
+          "sources": []
+        }
+      ],
+      "languages": [
+        "Hindi",
+        "English",
+        "Tamil",
+        "Telugu",
+        "Kannada",
+        "Malayalam",
+        "Bengali",
+        "Marathi",
+        "Gujarati",
+        "Odia"
+      ],
+      "primaryCategory": "Entertainment",
+      "secondaryCategories": [
+        "News",
+        "Music",
+        "Lifestyle"
+      ],
+      "footprint": {
+        "national": true,
+        "states": [],
+        "unclear": false
+      },
+      "relevance": "Global, localised for India",
+      "unverified": [],
+      "sources": []
+    },
+    {
+      "key": "jiohotstar",
+      "rows": [
+        {
+          "csvRow": 1,
+          "environment": "OTT",
+          "platforms": [
+            "Android",
+            "iOS",
+            "Web"
+          ],
+          "mediaTypes": [
+            "Video",
+            "Display"
+          ],
+          "sources": []
+        },
+        {
+          "csvRow": 12,
+          "environment": "CTV",
+          "platforms": [
+            "CTV/Smart TV"
+          ],
+          "mediaTypes": [
+            "Video",
+            "Display"
+          ],
+          "sources": []
+        }
+      ],
+      "languages": [
+        "Hindi",
+        "English",
+        "Tamil",
+        "Telugu",
+        "Kannada",
+        "Malayalam",
+        "Bengali",
+        "Marathi",
+        "Gujarati",
+        "Punjabi"
+      ],
+      "primaryCategory": "Entertainment",
+      "secondaryCategories": [
+        "Sports"
+      ],
+      "footprint": {
+        "national": true,
+        "states": [],
+        "unclear": false
+      },
+      "relevance": "Indian",
+      "unverified": [],
+      "sources": []
+    },
+    {
+      "key": "eenadu",
+      "rows": [
+        {
+          "csvRow": 29,
+          "environment": "Web/mWeb",
+          "platforms": [
+            "Web"
+          ],
+          "mediaTypes": [
+            "Display",
+            "Video"
+          ],
+          "sources": []
+        }
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "primaryCategory": "News",
+      "secondaryCategories": [
+        "Regional"
+      ],
+      "footprint": {
+        "national": false,
+        "states": [
+          "Andhra Pradesh",
+          "Telangana"
+        ],
+        "unclear": false
+      },
+      "relevance": "Indian",
+      "unverified": [],
+      "sources": []
+    },
+    {
+      "key": "zee5",
+      "rows": [
+        {
+          "csvRow": 4,
+          "environment": "OTT",
+          "platforms": [
+            "Android",
+            "iOS",
+            "Web"
+          ],
+          "mediaTypes": [
+            "Video",
+            "Display"
+          ],
+          "sources": []
+        },
+        {
+          "csvRow": 19,
+          "environment": "CTV",
+          "platforms": [
+            "CTV/Smart TV"
+          ],
+          "mediaTypes": [
+            "Video"
+          ],
+          "sources": []
+        }
+      ],
+      "languages": [
+        "Hindi",
+        "Tamil",
+        "Telugu",
+        "Kannada",
+        "Malayalam",
+        "Bengali",
+        "Marathi",
+        "English",
+        "Punjabi",
+        "Odia",
+        "Gujarati"
+      ],
+      "primaryCategory": "Entertainment",
+      "secondaryCategories": [
+        "Regional",
+        "Kids",
+        "News",
+        "Sports",
+        "Music"
+      ],
+      "footprint": {
+        "national": true,
+        "states": [],
+        "unclear": false
+      },
+      "relevance": "Indian",
+      "unverified": [],
+      "sources": []
+    },
+    {
+      "key": "xiaomi-tv-plus",
+      "rows": [
+        {
+          "csvRow": 17,
+          "environment": "CTV",
+          "platforms": [
+            "CTV/Smart TV"
+          ],
+          "mediaTypes": [
+            "Video"
+          ],
+          "sources": []
+        }
+      ],
+      "languages": [],
+      "primaryCategory": "Entertainment",
+      "secondaryCategories": [
+        "News",
+        "Sports",
+        "Kids"
+      ],
+      "footprint": {
+        "national": true,
+        "states": [],
+        "unclear": false
+      },
+      "relevance": "Global, available in India",
+      "unverified": [],
+      "sources": []
+    },
+    {
+      "key": "learncbse",
+      "rows": [
+        {
+          "csvRow": 25,
+          "environment": "Web/mWeb",
+          "platforms": [
+            "Web"
+          ],
+          "mediaTypes": [
+            "Display"
+          ],
+          "sources": []
+        }
+      ],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "primaryCategory": "Education",
+      "secondaryCategories": [],
+      "footprint": {
+        "national": true,
+        "states": [],
+        "unclear": false
+      },
+      "relevance": "Indian",
+      "unverified": [],
+      "sources": []
+    }
+  ]
+}

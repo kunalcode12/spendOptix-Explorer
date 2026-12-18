@@ -1,0 +1,47 @@
+{
+  "id": "coolita-channel",
+  "name": "Coolita Channel",
+  "aliases": ["Coolita", "Coolita OS"],
+  "about": "The free ad-supported TV (FAST) service of the Coolita smart-TV platform, with 1,000+ free channels across news, sports, movies and other genres in 100+ countries. India availability could not be confirmed.",
+  "owner": { "value": "Coolita (legal entity not verified)", "refs": ["G3-coolita-channel-F1"] },
+  "relevance": {
+    "value": "India presence not verified",
+    "reason": "Coolita's Aug 2026 release covers Indonesia and 100+ markets without mentioning India; no India line-up was found.",
+    "refs": ["G3-coolita-channel-F1"]
+  },
+  "surfaces": [
+    {
+      "row": 11,
+      "environment": "CTV",
+      "environmentNote": "A FAST service on the Coolita smart-TV platform.",
+      "platforms": ["CTV/Smart TV"],
+      "media": ["Video"],
+      "mediaNote": "Ad-supported FAST channels. Display not evidenced.",
+      "refs": ["G3-coolita-channel-F1"],
+      "mau": {
+        "verdict": "unverifiable",
+        "reference": null,
+        "referenceLabel": "Only a worldwide platform figure: 40M+ Coolita users (Aug 2026)",
+        "refs": ["G3-coolita-channel-F1"],
+        "note": "The CSV's 2M matches no source; the 40M covers the whole platform worldwide."
+      }
+    }
+  ],
+  "languages": [],
+  "unclearLanguages": [{ "language": "All", "note": "No India line-up was found." }],
+  "otherLanguages": [],
+  "categories": [
+    { "category": "Entertainment", "role": "primary", "refs": ["G3-coolita-channel-F1"] },
+    { "category": "News", "role": "secondary", "refs": ["G3-coolita-channel-F1"], "note": "Genre named in the global release." },
+    { "category": "Sports", "role": "secondary", "refs": ["G3-coolita-channel-F1"], "note": "Genre named in the global release." }
+  ],
+  "footprint": { "national": false, "states": [], "refs": [], "unknown": true, "note": "Not verified for India." },
+  "affinities": [
+    { "affinity": "News followers", "refs": ["G3-coolita-channel-F1"] },
+    { "affinity": "Sports fans", "refs": ["G3-coolita-channel-F1"] },
+    { "affinity": "Movie buffs", "refs": ["G3-coolita-channel-F1"] }
+  ],
+  "evidence": {},
+  "flags": [{ "kind": "foreign", "label": "India presence not verified", "detail": "Hidden by default." }],
+  "related": []
+}

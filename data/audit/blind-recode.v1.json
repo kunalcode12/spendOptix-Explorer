@@ -1,0 +1,380 @@
+{
+  "auditor": "blind re-coding agent",
+  "date": "2026-12-18",
+  "properties": [
+    {
+      "key": "viki",
+      "rows": [
+        {
+          "csvRow": 5,
+          "environment": "OTT",
+          "platforms": ["Android", "iOS", "Web"],
+          "mediaTypes": ["Video"],
+          "sources": [
+            "https://play.google.com/store/apps/details?id=com.viki.android&hl=en_IN&gl=IN",
+            "https://apps.apple.com/in/app/id445553058",
+            "https://www.viki.com/"
+          ],
+          "note": "Free tier is ad-supported (Play 'Contains ads', App Store 'Advertising', Viki Pass = ad-free); viki.com streams in the browser; no display unit evidenced."
+        }
+      ],
+      "languages": [],
+      "primaryCategory": "Entertainment",
+      "secondaryCategories": [],
+      "footprint": { "national": true, "states": [] },
+      "relevance": "Foreign-focused",
+      "unverified": [],
+      "sources": [
+        "https://play.google.com/store/apps/details?id=com.viki.android&hl=en_IN&gl=IN",
+        "https://apps.apple.com/in/app/id445553058",
+        "https://www.viki.com/"
+      ],
+      "notes": "Catalogue is subtitled Korean/Chinese/Taiwanese/Japanese/Thai content; no audio in any of the 11 languages found (subtitles excluded), so languages is empty. Sold in India: the India App Store storefront prices Viki Pass at Rs 299/449."
+    },
+    {
+      "key": "movieark",
+      "rows": [
+        {
+          "csvRow": 20,
+          "environment": "CTV",
+          "platforms": ["CTV/Smart TV"],
+          "mediaTypes": ["Video"],
+          "sources": [
+            "https://play.google.com/store/apps/details?id=com.tcl.movieark&hl=en_IN&gl=IN",
+            "https://www.bluestacks.com/apps/entertainment/movieark-stream-movies-live-on-pc.html"
+          ],
+          "note": "Android TV/Google TV app com.tcl.movieark (Play title now 'MovieArk: Stream Movies & TV'); 'Contains ads', free movie/TV/live-channel catalogue, so Video."
+        }
+      ],
+      "languages": ["English"],
+      "primaryCategory": "Entertainment",
+      "secondaryCategories": ["News", "Sports", "Kids"],
+      "footprint": { "national": false, "states": [], "unclear": true },
+      "relevance": "India presence not verified",
+      "unverified": ["footprint"],
+      "sources": [
+        "https://play.google.com/store/apps/details?id=com.tcl.movieark&hl=en_IN&gl=IN",
+        "https://www.bluestacks.com/apps/entertainment/movieark-stream-movies-live-on-pc.html"
+      ],
+      "notes": "Publisher FFALCON Overseas Marketing (TCL, Hong Kong). Catalogue and 200+ live channels are US-centric (ION, News 12 New York, Bloomberg TV+, Hollywood titles, Spanish TV; device list includes US-only Onn). No evidence of India availability or India sales found; would be 'Foreign-focused' if India reach were shown."
+    },
+    {
+      "key": "dramabox",
+      "rows": [
+        {
+          "csvRow": 2,
+          "environment": "OTT",
+          "platforms": ["Android", "iOS", "Web"],
+          "mediaTypes": ["Video"],
+          "sources": [
+            "https://play.google.com/store/apps/details?id=com.storymatrix.drama&hl=en_IN&gl=IN",
+            "https://apps.apple.com/in/app/id6445905219",
+            "https://www.dramabox.com/drama/42000033810/Three-Days-Till-I-Do",
+            "https://www.dramabox.com/video/42000033810_Three-Days-Till-I-Do/701960623_Episode-1"
+          ],
+          "note": "Play 'Contains ads' + IAP and App Store 'Advertising' on a video catalogue; dramabox.com episode pages serve playable 720p video, so Web is included."
+        }
+      ],
+      "languages": ["English"],
+      "primaryCategory": "Entertainment",
+      "secondaryCategories": [],
+      "footprint": { "national": true, "states": [] },
+      "relevance": "Global, available in India",
+      "unverified": ["languages"],
+      "sources": [
+        "https://play.google.com/store/apps/details?id=com.storymatrix.drama&hl=en_IN&gl=IN",
+        "https://apps.apple.com/in/app/id6445905219",
+        "https://www.dramabox.com/",
+        "https://www.dramabox.com/in",
+        "https://www.dramabox.com/business",
+        "https://www.dramabox.com/drama/42000033810/Three-Days-Till-I-Do"
+      ],
+      "notes": "STORYMATRIX PTE. LTD. (Singapore); English short dramas (it commissions English-language production); site editions in 16 non-Indian languages ('/in' is Indonesian), none in Hindi. Hindi-dubbed titles are claimed only by a secondary listicle that refused access (403), so languages is unverified. India App Store sells memberships in Rs."
+    },
+    {
+      "key": "moneycontrol",
+      "rows": [
+        {
+          "csvRow": 21,
+          "environment": "Web/mWeb",
+          "platforms": ["Web"],
+          "mediaTypes": ["Display"],
+          "sources": [
+            "https://hindi.moneycontrol.com/",
+            "https://gujarati.moneycontrol.com/",
+            "https://hindi.moneycontrol.com/news/videos/markets/china-cars-banned-in-usa-it-stocks-rose-watch-video-to-know-more-2488820.html",
+            "https://www.themediaant.com/digital/money-control-website-advertising/video"
+          ],
+          "note": "Display ad stack (Google Publisher Tag/securepubads, PubMatic, moneycontrol gpt.js) on the editions; site videos are YouTube embeds and the only video 'rate card' is generic third-party copy, so Video not coded."
+        }
+      ],
+      "languages": ["English", "Hindi", "Gujarati"],
+      "primaryCategory": "Finance",
+      "secondaryCategories": ["News"],
+      "footprint": { "national": true, "states": [] },
+      "relevance": "Indian",
+      "unverified": [],
+      "sources": [
+        "https://play.google.com/store/apps/details?id=com.divum.MoneyControl&hl=en_IN&gl=IN",
+        "https://hindi.moneycontrol.com/",
+        "https://gujarati.moneycontrol.com/"
+      ],
+      "notes": "Network18 Media & Investments (Mumbai). English main site plus dedicated Hindi and Gujarati business-news editions. www.moneycontrol.com refused automated access (403), so the English homepage itself was not read."
+    },
+    {
+      "key": "browsehere",
+      "rows": [
+        {
+          "csvRow": 14,
+          "environment": "CTV",
+          "platforms": ["CTV/Smart TV"],
+          "mediaTypes": [],
+          "sources": [
+            "https://play.google.com/store/apps/details?id=com.tcl.browser&hl=en_IN&gl=IN"
+          ],
+          "note": "TV browser com.tcl.browser (Play title 'TV Web Browser - BrowseHere'); listing has no 'Contains ads' label, declares no data collected and ships an ad blocker, so no ad format is evidenced."
+        }
+      ],
+      "languages": [],
+      "primaryCategory": "Utilities",
+      "secondaryCategories": ["Entertainment"],
+      "footprint": { "national": true, "states": [] },
+      "relevance": "Global, available in India",
+      "unverified": ["mediaTypes"],
+      "sources": [
+        "https://play.google.com/store/apps/details?id=com.tcl.browser&hl=en_IN&gl=IN",
+        "https://kr-asia.com/smart-tvs-are-booming-in-latam-and-tcls-browsehere-is-cashing-in",
+        "https://www.tcl.com/in/en/blog/guides/top-5-best-browsers-for-android-tv"
+      ],
+      "notes": "Developer Shenzhen Thunderbird Network Media (TCL, China); KR-Asia (Dec 2024) puts its base in LatAm/SEA/Eastern Europe with no India mention, and TCL India's browser guide omits it. India availability is inferred from the Play device list naming India-market TVs (Nokia Smart TV, Realme TV, Mi TV Stick). Home page promotes free movies/anime, hence Entertainment as secondary."
+    },
+    {
+      "key": "soda-reels",
+      "rows": [
+        {
+          "csvRow": 9,
+          "environment": "OTT",
+          "platforms": ["Android", "iOS"],
+          "mediaTypes": ["Video"],
+          "sources": [
+            "https://play.google.com/store/apps/details?id=com.sodareels.drama.short&hl=en_IN&gl=IN",
+            "https://apps.apple.com/in/app/id6758488784"
+          ],
+          "note": "Play 'Contains ads' + IAP (reviews complain of heavy ads); iOS app (same developer site jinchuanlingyun.com) declares Advertising; no web player found (sodareels.com root returns 404)."
+        }
+      ],
+      "languages": ["English"],
+      "primaryCategory": "Entertainment",
+      "secondaryCategories": [],
+      "footprint": { "national": true, "states": [] },
+      "relevance": "Global, available in India",
+      "unverified": ["languages"],
+      "sources": [
+        "https://play.google.com/store/apps/details?id=com.sodareels.drama.short&hl=en_IN&gl=IN",
+        "https://apps.apple.com/in/app/id6758488784",
+        "https://jinchuanlingyun.com"
+      ],
+      "notes": "Chinese developer (Jinchuan Lingyun, Chengdu); Play title is now 'Soda Reels: Short Dramas'. Listed on the India App Store storefront (a US-only control app returns 404 there), so it is available in India. No content-language statement anywhere: Hindi/Bengali in the App Store list are UI languages only, and English is inferred from the English-only listing."
+    },
+    {
+      "key": "samsung-tv-plus",
+      "rows": [
+        {
+          "csvRow": 18,
+          "environment": "CTV",
+          "platforms": ["CTV/Smart TV"],
+          "mediaTypes": ["Video"],
+          "sources": [
+            "https://www.samsung.com/in/tvs/smart-tv/samsung-tv-plus/",
+            "https://news.samsung.com/in/samsung-tv-plus-onboards-etv-network-to-strengthen-regional-fast-channel-line-up-in-india"
+          ],
+          "note": "Pre-installed on Samsung Smart TVs; Samsung calls it 'the free ad-supported streaming TV (FAST) service in India' serving advertisers, so Video; no TV Plus display unit evidenced."
+        }
+      ],
+      "languages": ["Hindi", "English", "Tamil", "Telugu", "Kannada", "Malayalam", "Bengali", "Marathi", "Gujarati", "Punjabi", "Odia"],
+      "primaryCategory": "Entertainment",
+      "secondaryCategories": ["News", "Sports", "Kids", "Music", "Lifestyle"],
+      "footprint": { "national": true, "states": [] },
+      "relevance": "Global, localised for India",
+      "unverified": [],
+      "sources": [
+        "https://www.samsung.com/in/tvs/smart-tv/samsung-tv-plus/",
+        "https://news.samsung.com/in/samsung-tv-plus-india-expands-to-200-channels-partners-with-nh-studioz",
+        "https://news.samsung.com/in/samsung-tv-plus-onboards-etv-network-to-strengthen-regional-fast-channel-line-up-in-india",
+        "https://vdapi.samsung.com/tvs/tvpersonalize/api/tvapps/appserver/tvplusGenre?country=IN",
+        "https://vdapi.samsung.com/tvs/tvpersonalize/api/tvapps/appserver/tvplusApp?country=IN&genre=Regional%20News&order=asc&offset=0&size=999"
+      ],
+      "notes": "Samsung's own India channel feed lists 205 channels in 11 genres; Hindi News and English News genres plus Regional News channels in Bengali, Gujarati, Marathi, Malayalam, Kannada, Telugu, Tamil, Punjabi and Odia. News is about 29% of channels (59/205) against 41 Entertainment + 19 Movies; Entertainment chosen as primary for a mixed aggregator."
+    },
+    {
+      "key": "jiohotstar",
+      "rows": [
+        {
+          "csvRow": 1,
+          "environment": "OTT",
+          "platforms": ["Android", "iOS", "Web"],
+          "mediaTypes": ["Display", "Video"],
+          "sources": [
+            "https://play.google.com/store/apps/details?id=in.startv.hotstar&hl=en_IN&gl=IN",
+            "https://apps.apple.com/in/app/jiohotstar/id934459219",
+            "https://www.hotstar.com/in/explore",
+            "https://ads.hotstar.com/ad-formats",
+            "https://ads.hotstar.com/frequently-asked-questions/"
+          ],
+          "note": "Official ad specs: Fence display unit (mobile, portrait) plus non-skippable pre-roll and mid-roll video; apps on Play and App Store, web player at hotstar.com."
+        },
+        {
+          "csvRow": 12,
+          "environment": "CTV",
+          "platforms": ["CTV/Smart TV"],
+          "mediaTypes": ["Video"],
+          "sources": [
+            "https://ads.hotstar.com/ad-formats",
+            "https://ads.hotstar.com/frequently-asked-questions/",
+            "https://www.jiostar.com/?p=2931",
+            "https://apps.apple.com/in/app/jiohotstar/id934459219"
+          ],
+          "note": "Pre-roll is 'displayed on both mobile and CTV'; JioStar newsroom cites ~60% of watch-time from Connected TVs; no CTV display format in the official specs."
+        }
+      ],
+      "languages": ["Hindi", "English", "Tamil", "Telugu", "Kannada", "Malayalam", "Bengali", "Marathi", "Odia"],
+      "primaryCategory": "Entertainment",
+      "secondaryCategories": ["Sports", "Kids"],
+      "footprint": { "national": true, "states": [] },
+      "relevance": "Indian",
+      "unverified": [],
+      "sources": [
+        "https://play.google.com/store/apps/details?id=in.startv.hotstar&hl=en_IN&gl=IN",
+        "https://apps.apple.com/in/app/jiohotstar/id934459219",
+        "https://www.hotstar.com/in/explore",
+        "https://www.hotstar.com/in/browse/category/odia/1260102771",
+        "https://www.jiostar.com/?p=2826",
+        "https://www.jiostar.com/?p=2931"
+      ],
+      "notes": "JioStar India (Mumbai). hotstar.com maps /in/languages/<x> to language browse categories for Hindi, English, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi and Odia; Gujarati and Punjabi have no such category, so they are excluded. Odia rests on that category alone (its contents need JavaScript to load)."
+    },
+    {
+      "key": "eenadu",
+      "rows": [
+        {
+          "csvRow": 29,
+          "environment": "Web/mWeb",
+          "platforms": ["Web"],
+          "mediaTypes": ["Display"],
+          "sources": [
+            "https://www.eenadu.net/",
+            "https://www.eenadu.net/telangana/etv-live"
+          ],
+          "note": "Display ad containers (roadblock 'body advt' ad divs) on the homepage; the ETV Live page is a YouTube embed, so no own video inventory is evidenced."
+        }
+      ],
+      "languages": ["Telugu"],
+      "primaryCategory": "News",
+      "secondaryCategories": ["Regional"],
+      "footprint": { "national": false, "states": ["Andhra Pradesh", "Telangana"] },
+      "relevance": "Indian",
+      "unverified": [],
+      "sources": [
+        "https://www.eenadu.net/"
+      ],
+      "notes": "Ushodaya Enterprises; 'online edition of the largest circulated Telugu daily'. Andhra Pradesh and Telangana have their own sections and district pages; the Karnataka/Tamil Nadu/Odisha/Delhi/Mumbai pages are Telugu-language coverage, not other-language editions. No English edition found."
+    },
+    {
+      "key": "zee5",
+      "rows": [
+        {
+          "csvRow": 4,
+          "environment": "OTT",
+          "platforms": ["Android", "iOS", "Web"],
+          "mediaTypes": ["Display", "Video"],
+          "sources": [
+            "https://play.google.com/store/apps/details?id=com.graymatrix.did&hl=en_IN&gl=IN",
+            "https://helpcenter.zee5.com/portal/en/kb/articles/what-are-the-supported-devices-and-system-requirements",
+            "https://adsmanagerhelp.zee5.com/portal/en/kb/articles/ad-formats"
+          ],
+          "note": "ZEE5 Ads Manager formats: bumper/pre/mid/post-roll video plus leaderboard, medium rectangle, mobile banner and native display; Android, iOS and web browsers supported."
+        },
+        {
+          "csvRow": 19,
+          "environment": "CTV",
+          "platforms": ["CTV/Smart TV"],
+          "mediaTypes": ["Video"],
+          "sources": [
+            "https://helpcenter.zee5.com/portal/en/kb/articles/what-are-the-supported-devices-and-system-requirements",
+            "https://www.campaignindia.in/article/why-zee5s-language-first-bet-may-be-its-best-yet/503463"
+          ],
+          "note": "TV apps on Android/Google TV, Samsung, LG, Fire TV and Apple TV; ad-supported catalogue on CTV, and Campaign India (2025) reports new premium CTV formats incl. pause ads, but no official CTV display spec, so Video only."
+        }
+      ],
+      "languages": ["Hindi", "English", "Tamil", "Telugu", "Kannada", "Malayalam", "Bengali", "Marathi", "Gujarati", "Punjabi", "Odia"],
+      "primaryCategory": "Entertainment",
+      "secondaryCategories": ["Sports", "Kids"],
+      "footprint": { "national": true, "states": [] },
+      "relevance": "Indian",
+      "unverified": [],
+      "sources": [
+        "https://play.google.com/store/apps/details?id=com.graymatrix.did&hl=en_IN&gl=IN",
+        "https://www.zee5.com/global/blog/?p=13309",
+        "https://helpcenter.zee5.com/portal/en/kb/articles/what-are-the-supported-devices-and-system-requirements",
+        "https://www.campaignindia.in/article/why-zee5s-language-first-bet-may-be-its-best-yet/503463"
+      ],
+      "notes": "Play listing names Hindi, Tamil, Telugu, Malayalam, Bengali, Marathi, Kannada and English; Gujarati, Punjabi and Odia (plus Bhojpuri) come from ZEE5's own blog listing 12 languages with example titles. Play developer is Z5X Global FZ-LLC (Dubai, a Zee entity), but the product is India-first, with live sports 'in India' and a kids zone."
+    },
+    {
+      "key": "xiaomi-tv-plus",
+      "rows": [
+        {
+          "csvRow": 17,
+          "environment": "CTV",
+          "platforms": ["CTV/Smart TV"],
+          "mediaTypes": ["Video"],
+          "sources": [
+            "https://play.google.com/store/apps/details?id=com.mitv.tvhome.mitvplus&hl=en_IN&gl=IN",
+            "https://www.tribuneindia.com/news/business/grow-with-xiaomi-powering-indias-internet-ecosystem-with-on-device-ai-innovations"
+          ],
+          "note": "Free live-TV (FAST) app for Xiaomi TVs, boxes and sticks; Xiaomi India says it runs 'smart ad solutions across PatchWall & Xiaomi TV+'. The ad format is not stated, so Video rests on the ad-supported live-video catalogue."
+        }
+      ],
+      "languages": ["Hindi"],
+      "primaryCategory": "Entertainment",
+      "secondaryCategories": ["News", "Sports", "Kids"],
+      "footprint": { "national": true, "states": [] },
+      "relevance": "Global, localised for India",
+      "unverified": ["languages"],
+      "sources": [
+        "https://play.google.com/store/apps/details?id=com.mitv.tvhome.mitvplus&hl=en_IN&gl=IN",
+        "https://www.tribuneindia.com/news/business/grow-with-xiaomi-powering-indias-internet-ecosystem-with-on-device-ai-innovations"
+      ],
+      "notes": "Developer Xiaomi Singapore; the India Play description names ABP News, Zee News, TV9 and India TV News, which verifies Hindi only. The language of the TV9 feed, English channels and other regional channels are not verified, and mi.com/in returned 403. The description leads with news channels, so News could arguably be primary."
+    },
+    {
+      "key": "learncbse",
+      "rows": [
+        {
+          "csvRow": 25,
+          "environment": "Web/mWeb",
+          "platforms": ["Web"],
+          "mediaTypes": ["Display"],
+          "sources": [
+            "https://www.learncbse.in/"
+          ],
+          "note": "Google AdSense (adsbygoogle/pagead2) and Ezoic display ad code on the homepage; 'video lectures' link out to a YouTube channel, so no own video inventory."
+        }
+      ],
+      "languages": ["English", "Hindi"],
+      "primaryCategory": "Education",
+      "secondaryCategories": [],
+      "footprint": { "national": true, "states": [] },
+      "relevance": "Indian",
+      "unverified": [],
+      "sources": [
+        "https://www.learncbse.in/",
+        "https://www.learncbse.in/hindi-ncert-solutions/",
+        "https://www.learncbse.in/ncert-solutions-for-class-10-hindi-kshitiz/",
+        "https://www.learncbse.in/ncert-solutions-for-class-10-kshitiz-ii-hindi-chapter-1/",
+        "https://www.learncbse.in/ap-ssc-10th-class-telugu-model-papers-english-medium/"
+      ],
+      "notes": "English-language CBSE/NCERT study site (India-first; owner not checked). Hindi counts through the dedicated Hindi-subject solution section written in Hindi (e.g. a Class 10 Kshitiz chapter page with about 8,000 Devanagari characters). A single Telugu model-paper page has no Telugu text and is not counted; Sanskrit and Urdu are outside the list."
+    }
+  ]
+}

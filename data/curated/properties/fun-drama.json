@@ -1,0 +1,42 @@
+{
+  "id": "fun-drama",
+  "name": "Fun Drama",
+  "aliases": ["Fun Drama - Watch Short Dramas"],
+  "about": "An Android app of short dramas and movies in short episodes, earning mainly from in-app purchases. India availability and Indian-language content were not found.",
+  "owner": { "value": "Juliang Wuxian (China flag on a store mirror)", "refs": ["G4-F66", "G4-F67"] },
+  "relevance": {
+    "value": "Foreign-focused",
+    "reason": "A foreign developer's app; no India, Hindi or Indian-language content is mentioned, and its iOS listing is missing from the India store.",
+    "refs": ["G4-F67", "G4-F71", "G4-F72"]
+  },
+  "surfaces": [
+    {
+      "row": 10,
+      "environment": "OTT",
+      "environmentNote": "A mobile video-streaming catalogue app of short dramas and movies.",
+      "platforms": ["Android"],
+      "media": ["Video"],
+      "mediaNote": "In-app ad inventory is unclear: the store says \"Ads: No\" but 26 ad SDKs were detected. Display not evidenced.",
+      "refs": ["G4-F66", "G4-F67", "G4-F70"],
+      "mau": {
+        "verdict": "unverifiable",
+        "reference": null,
+        "referenceLabel": "appgoblin model: about 1.1M monthly users, scope unstated",
+        "refs": ["G4-F69"],
+        "note": "No India figure was found."
+      }
+    }
+  ],
+  "languages": [],
+  "unclearLanguages": [{ "language": "All", "note": "English description only; audio language not verified." }],
+  "otherLanguages": [],
+  "categories": [{ "category": "Entertainment", "role": "primary", "refs": ["G4-F66", "G4-F67"] }],
+  "footprint": { "national": false, "states": [], "refs": [], "unknown": true, "note": "Not verified." },
+  "affinities": [
+    { "affinity": "Drama & serial viewers", "refs": ["G4-F68"] },
+    { "affinity": "Movie buffs", "refs": ["G4-F68"] }
+  ],
+  "evidence": {},
+  "flags": [{ "kind": "foreign", "label": "Foreign-focused", "detail": "Hidden by default." }],
+  "related": [{ "id": "soda-reels", "note": "Both developer websites use the same template footer; common ownership is not verified." }]
+}

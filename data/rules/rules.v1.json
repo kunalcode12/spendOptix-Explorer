@@ -1,0 +1,190 @@
+{
+  "version": "rules.v1",
+  "about": "Every heuristic the build uses, in one versioned file. Changing a number here changes the dataset on the next `npm run data`; nothing is random, so the same inputs always give the same output.",
+
+  "confidence": {
+    "High": "An authoritative source about this property (company disclosure, audited panel, app store, owner site).",
+    "Medium": "A market benchmark combined with evidence about this property, or a plausible but unconfirmed figure.",
+    "Low": "A prior or stacked assumptions, or a figure that the evidence questions. Modelled audience splits are never High."
+  },
+
+  "relevance": {
+    "hiddenByDefault": ["Foreign-focused", "India presence not verified"],
+    "verdicts": {
+      "Indian": "Indian owner or clearly India-first product.",
+      "Global, localised for India": "Global service with an India edition: Indian channels, languages or ad sales.",
+      "Global, available in India": "Global service available in India without verified Indian content.",
+      "Foreign-focused": "Reachable from India, but its catalogue or audience is mainly foreign. Hidden by default. When both this and \"Global, available in India\" fit, this one is used: being reachable does not make a foreign catalogue Indian inventory.",
+      "India presence not verified": "No evidence it is available or sold in India. Hidden by default."
+    }
+  },
+
+  "cpm": {
+    "outlier": { "zThreshold": 3.5, "minRelativeGap": 0.3, "roundDownTo": 5, "madScale": 0.6745 },
+    "templated": { "minModeShare": 0.6 }
+  },
+
+  "floor": {
+    "ratios": { "CTV": 0.8, "OTT": 0.75, "App": 0.7, "Web/mWeb": 0.65 },
+    "roundDownTo": 5,
+    "note": "No property publishes floors. A floor is a fixed share of the (corrected) CPM by environment, rounded down to ₹5: premium CTV sells closest to rate card, open web furthest. Assumption, confidence Low."
+  },
+
+  "mau": {
+    "confidence": { "corroborated": "High", "plausible": "Medium", "unverifiable": "Medium", "questioned": "Low", "contradicted": "Low" },
+    "text": {
+      "corroborated": "An audited panel (Comscore) or company figure from 2024 or later is within 0.5–2x of the CSV.",
+      "plausible": "Older, network-level or proxy figures are consistent with the CSV, but nothing confirms it exactly.",
+      "unverifiable": "No comparable public figure was found. Kept as given.",
+      "questioned": "The CSV is above an upper-bound proxy (for example monthly India visits), but by less than 2x.",
+      "contradicted": "The CSV is more than 2x away from the best public figure."
+    },
+    "policy": "The CSV figure is never replaced; the verdict sets its confidence and is shown beside it."
+  },
+
+  "language": {
+    "depthWeights": { "core": 1, "full": 0.25, "partial": 0.05 },
+    "otherDepth": "partial",
+    "footprintNote": "For a regional property each language also counts only in proportion to how many of its internet users live in the property's home states (×0.1 elsewhere), so a South-Indian platform's Hindi slice is not sized on all of India's Hindi users.",
+    "baseByEnvironment": { "App": "video", "OTT": "video", "CTV": "ctv", "Web/mWeb": "text" },
+    "bases": {
+      "video": {
+        "label": "Preferred language for online video (Google, 2020)",
+        "refs": ["B3-06", "B2-S1"],
+        "shares": { "Hindi": 54, "English": 16, "Telugu": 7, "Kannada": 6, "Tamil": 5, "Bengali": 3 },
+        "remainder": { "pct": 9, "splitByMotherTongue": ["Marathi", "Gujarati", "Odia", "Malayalam", "Punjabi", "Other"] }
+      },
+      "ctv": {
+        "label": "First language of CTV viewers (WPP Media / The Trade Desk / Ormax, 2026)",
+        "refs": ["B3-07"],
+        "shares": { "Hindi": 63, "English": 10, "Telugu": 10, "Tamil": 9, "Malayalam": 4, "Kannada": 2, "Marathi": 1, "Bengali": 1, "Punjabi": 0.25, "Gujarati": 0.25, "Odia": 0.25, "Other": 1 },
+        "note": "Chart labels shown as 0 are taken as 0.25 (the middle of the 0–0.5 rounding range); Other = Bhojpuri, Haryanvi, Rajasthani and Assamese at 0.25 each."
+      },
+      "text": {
+        "label": "Digital news users by language (KPMG–Google, 2021 projection)",
+        "refs": ["B3-26", "B3-27", "B3-03", "B2-S1"],
+        "shares": { "Hindi": 144, "English": 199, "Marathi": 32, "Bengali": 26, "Tamil": 24, "Telugu": 17, "Kannada": 17, "Gujarati": 14, "Malayalam": 9 },
+        "remainder": { "indianNewsUsers": 284, "otherInternetUsers": 110, "eightLanguageInternetUsers": 426, "splitByMotherTongue": ["Odia", "Punjabi", "Other"] },
+        "note": "English = 284 − 85 (KPMG: Indian-language news users exceed English by about 85M). Languages outside KPMG's 8 get 284 × 110/426, split by Census mother tongue."
+      }
+    }
+  },
+
+  "geo": {
+    "internetCapPer100": 129.03,
+    "metroInternetPer100": 129.03,
+    "hindiMetroRule": "max(city Hindi mother-tongue share, state Hindi L1+L2+L3 share)",
+    "englishMetroMultiplier": 2.0,
+    "englishMetroMax": 0.6,
+    "footprintEpsilon": 0.1,
+    "ctvMetroSkew": {
+      "ctvShareInBigCities": { "value": 0.41, "refs": ["B3-33"], "label": "41% of the CTV audience lives in cities of 1M+ (Ormax 2025)" },
+      "internetShareInBigCities": { "value": 0.23, "refs": ["B1-33"], "label": "23% of active internet users live in the top 9 metros or other 1M+ cities (ICUBE 2024: 14% + 9%)" }
+    },
+    "notes": [
+      "English speakers are more urban than the state average; Census 2011 has no urban/rural split of English speakers, so metro English = state English share × 2, capped at 60% and at the state's total English speakers (assumption).",
+      "Internet use = TRAI subscriptions per 100 people, capped at the national urban level (129.03) because multi-SIM counts exceed 100. Metros use 129.03; the rest of each state takes the density that keeps the state total.",
+      "A regional property's users are weighted ×1 in its home states and ×0.1 elsewhere (diaspora and migrants)."
+    ]
+  },
+
+  "gender": {
+    "baseMale": {
+      "OTT": { "value": 0.59, "refs": ["B1-06"], "label": "Ormax 2025 OTT universe: 59% men" },
+      "CTV": { "value": 0.61, "refs": ["B1-07"], "label": "Ormax 2025 CTV audience: 61% men" },
+      "App": { "value": 0.53, "refs": ["B1-01"], "label": "ICUBE 2024 active internet users: 53% male" },
+      "Web/mWeb": { "value": 0.53, "refs": ["B1-01"], "label": "ICUBE 2024 active internet users: 53% male" }
+    },
+    "unknownPct": { "OTT": 5, "App": 10, "Web/mWeb": 15, "CTV": 20 },
+    "unknownNote": "Share of users whose gender cannot be inferred (logged-out web, shared TV screens). Assumption by environment.",
+    "categoryTilt": { "Sports": 1.0, "Finance": 0.7, "Gaming": 0.6, "News": 0.5, "Utilities": 0.3, "Entertainment": 0, "Regional": 0, "Music": 0, "Education": 0, "Shopping": -0.2, "Kids": -0.3, "Lifestyle": -0.5 },
+    "affinityTilt": { "Cricket fans": 0.5, "Sports fans": 0.4, "Movie buffs": 0.1, "Drama & serial viewers": -0.4, "News followers": 0.2, "Business & finance followers": 0.4, "Students & exam aspirants": 0, "Young parents": -0.3, "Young professionals": 0.1, "Tech & gadget enthusiasts": 0.4, "Auto intenders": 0.5, "Music lovers": -0.1 },
+    "secondaryWeight": 0.25,
+    "affinityWeight": 0.5,
+    "evidenceWeight": 0.5,
+    "method": "Start from the environment benchmark (MAU-weighted across the property's screens), shift it on the log-odds scale by the primary category, a quarter of the average secondary-category shift and half the average affinity shift, then average 50/50 (log-odds) with any published split for the property."
+  },
+
+  "age": {
+    "mobileBase": { "pct": [33.0, 37.6, 16.6, 7.3, 5.6], "refs": ["B1-50"], "label": "Facebook users in India by age, Nov 2026 (55+ = 55–64 + 65+)" },
+    "populationAdults": { "pct": [12.1, 16.8, 14.8, 11.5, 15.9], "refs": ["B1-18"], "label": "India population by age, end 2026 (55+ = 55–64 + 65+)" },
+    "ctvPopulationWeight": 0.5,
+    "categoryMult": {
+      "News": [0.8, 0.95, 1.15, 1.3, 1.4],
+      "Finance": [0.7, 1.1, 1.2, 1.1, 1.0],
+      "Sports": [1.2, 1.1, 0.9, 0.8, 0.7],
+      "Kids": [0.6, 1.3, 1.3, 0.8, 0.7],
+      "Education": [1.6, 0.9, 0.9, 0.6, 0.4],
+      "Gaming": [1.4, 1.1, 0.8, 0.6, 0.5],
+      "Music": [1.2, 1.0, 0.9, 0.9, 0.9],
+      "Lifestyle": [1.1, 1.1, 1.0, 0.9, 0.8],
+      "Shopping": [1.0, 1.1, 1.0, 0.9, 0.9]
+    },
+    "affinityMult": {
+      "Students & exam aspirants": [1.5, 0.8, 0.8, 0.6, 0.5],
+      "Young parents": [0.6, 1.4, 1.3, 0.7, 0.5],
+      "Young professionals": [1.2, 1.3, 0.8, 0.6, 0.5],
+      "Business & finance followers": [0.8, 1.1, 1.2, 1.1, 1.0],
+      "News followers": [0.9, 1.0, 1.1, 1.1, 1.2],
+      "Cricket fans": [1.1, 1.05, 1.0, 0.9, 0.85],
+      "Drama & serial viewers": [0.85, 1.0, 1.1, 1.1, 1.1],
+      "Tech & gadget enthusiasts": [1.2, 1.15, 0.9, 0.7, 0.6],
+      "Auto intenders": [1.0, 1.15, 1.1, 0.9, 0.7]
+    },
+    "secondaryWeight": 0.25,
+    "affinityWeight": 0.5,
+    "evidenceWeight": 0.5,
+    "method": "Mobile and web start from the Facebook age mix; CTV averages it with the adult population (TV is a household screen). Category and affinity multipliers (assumptions) are applied on the log scale with the same weights as gender, then the result is averaged 50/50 with any published age split for the property, converted to the brief's bands assuming an even spread within each published band."
+  },
+
+  "income": {
+    "classes": {
+      "refs": ["B1-52", "B1-53"],
+      "label": "PRICE ICE 360: share of people by household income class, 2020-21 prices",
+      "thresholdsLakh": [1.25, 5, 30],
+      "fy21": [13.8, 51.7, 30.5, 4.0],
+      "fy31": [5.1, 37.1, 46.7, 11.0],
+      "fy26Weight": 0.5
+    },
+    "cpi": {
+      "refs": ["B4-CPI1", "B4-CPI2"],
+      "label": "RBI: CPI (All India, combined) annual inflation, 2021-22 to 2025-26",
+      "ratesPct": [5.5, 6.7, 5.4, 4.6, 2.1]
+    },
+    "paretoAlpha": 1.5,
+    "bandEdgesLakh": [1.8, 3.6, 7.2, 12],
+    "tilt": { "metroGamma": 0.35, "stateDensityDelta": 0.4, "englishBeta": 0.2, "ctvBeta": 0, "financeBeta": 0.15 },
+    "ctvNote": "No extra tilt for TV screens: their metro skew alone already puts a TV-only property at the CTV benchmark (44% NCCS A); a further tilt overshoots it.",
+    "affinityTilt": { "Business & finance followers": 0.3, "Young professionals": 0.3, "Auto intenders": 0.2, "Tech & gadget enthusiasts": 0.2, "Students & exam aspirants": -0.2 },
+    "affinityWeight": 0.5,
+    "method": "PRICE's 2020-21 class shares are moved halfway to its 2030-31 projection (FY26), the class thresholds are restated in 2025-26 prices with RBI CPI, and each class is spread over the brief's monthly bands with a Pareto curve (α 1.5). Each place is then tilted toward richer bands if it is a metro or has more internet subscriptions per person than India (a proxy for affluence), centred so India as a whole keeps the PRICE mix; a property adds its own tilt for its English share, TV-screen share, a Finance focus and affluent affinities, and its mix follows where its users live. Always confidence Low."
+  },
+
+  "under18": {
+    "method": "Only where the property publishes an age split that includes under-18s (converted assuming an even spread within the published band), or where the product is for school students. Shown on the age card and removed from reach when an age filter is on."
+  },
+
+  "affinityRules": [
+    { "id": "AF1", "affinity": "Cricket fans", "text": "Live cricket (streams, live scores or ball-by-ball) or cricket as the main focus." },
+    { "id": "AF2", "affinity": "Sports fans", "text": "A sports section or product, or sports rights." },
+    { "id": "AF3", "affinity": "Movie buffs", "text": "A film catalogue or film channels; for publishers, a dedicated film/Bollywood section." },
+    { "id": "AF4", "affinity": "Drama & serial viewers", "text": "TV serials, web series or short dramas." },
+    { "id": "AF5", "affinity": "News followers", "text": "A news category or live news channels." },
+    { "id": "AF6", "affinity": "Business & finance followers", "text": "A finance category, a business/markets section or business channels." },
+    { "id": "AF7", "affinity": "Students & exam aspirants", "text": "An education, exam or jobs product or section." },
+    { "id": "AF8", "affinity": "Young parents", "text": "A kids catalogue or kids section." },
+    { "id": "AF9", "affinity": "Young professionals", "text": "Career or professional content." },
+    { "id": "AF10", "affinity": "Tech & gadget enthusiasts", "text": "A technology section or tech channels." },
+    { "id": "AF11", "affinity": "Auto intenders", "text": "An auto section or auto channels." },
+    { "id": "AF12", "affinity": "Music lovers", "text": "A music catalogue, music channels or music videos." }
+  ],
+
+  "categoryPolicy": "One primary category (the main vertical) plus secondary categories only for real product lines: verticals, licensed rights, or channel genres on an aggregator. Sections of a news site become affinities, not categories. Regional = the main language is not Hindi or English, or regional languages are at least 40% of the property.",
+
+  "mediaPolicy": "A media type is listed only if it is evidenced for that screen or the brand's product there (ad formats, a rate card, a video catalogue). A web row with no evidence of either is listed as Display on the strength of the rate card alone (Low). Video embedded from YouTube does not count: those ads are YouTube's to sell.",
+
+  "reach": {
+    "formula": "reach = MAU × Σ(language share) × Σ(place share) × income share (per place) × gender share × age share",
+    "method": "MAU is the largest matching screen (screens are not added: the same people use several). Several values inside one filter add up (OR); different filters multiply (AND), assuming independence, except income, which is applied separately for metro and non-metro users. Reach is at least 1 for a live property."
+  }
+}

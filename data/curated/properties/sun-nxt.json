@@ -1,0 +1,63 @@
+{
+  "id": "sun-nxt",
+  "name": "Sun NXT",
+  "aliases": ["Sun NXT - Live TV & Movies", "SunNXT"],
+  "about": "Sun TV Network's streaming app and site: 4,000+ films, serials and web series, 44+ live Sun TV Network channels, comedy clips and Sun NXT Shorts micro-dramas, led by South Indian languages.",
+  "owner": { "value": "Sun TV Network Limited, Chennai, India", "refs": ["G2-F40", "G2-F45", "G2-F46"] },
+  "relevance": {
+    "value": "Indian",
+    "reason": "Indian owner and HQ; India App Store listing; Indian-language live channels.",
+    "refs": ["G2-F40", "G2-F45", "G2-F46"]
+  },
+  "surfaces": [
+    {
+      "row": 7,
+      "environment": "OTT",
+      "environmentNote": "A video-streaming catalogue app and site.",
+      "platforms": ["Android", "iOS", "Web"],
+      "media": ["Video"],
+      "mediaNote": "Ads are shown to non-premium tiers. Display not verified.",
+      "refs": ["G2-F40", "G2-F44", "G2-F45", "G2-F47"],
+      "mau": {
+        "verdict": "plausible",
+        "reference": 15000000,
+        "referenceLabel": "About 15M users in Feb 2020; \"20 Million+\" undated (Wikipedia, secondary)",
+        "refs": ["G2-F46", "G2-F45"],
+        "note": "Only old or undated secondary figures exist; the CSV's 12.5M is close to them."
+      }
+    }
+  ],
+  "languages": [
+    { "language": "Tamil", "depth": "core", "refs": ["G2-F45", "G2-F47"] },
+    { "language": "Telugu", "depth": "core", "refs": ["G2-F45", "G2-F47"] },
+    { "language": "Kannada", "depth": "core", "refs": ["G2-F45", "G2-F47"] },
+    { "language": "Malayalam", "depth": "core", "refs": ["G2-F45", "G2-F47"] },
+    { "language": "Hindi", "depth": "full", "refs": ["G2-F45", "G2-F47"], "note": "Hindi movies and the Sun Neo live channel." },
+    { "language": "Bengali", "depth": "full", "refs": ["G2-F45"], "note": "Listed; Sun Bangla live channel." },
+    { "language": "Marathi", "depth": "full", "refs": ["G2-F45"], "note": "Listed; Sun Marathi live channel." }
+  ],
+  "unclearLanguages": [{ "language": "English", "note": "The website header names English movies, but no English catalogue was verified." }],
+  "otherLanguages": [],
+  "categories": [
+    { "category": "Entertainment", "role": "primary", "refs": ["G2-F40"] },
+    { "category": "Regional", "role": "secondary", "refs": ["G2-F45"], "note": "Main languages are South Indian." },
+    { "category": "News", "role": "secondary", "refs": ["G2-F45"], "note": "Sun News live channel." },
+    { "category": "Music", "role": "secondary", "refs": ["G2-F45"], "note": "Sun Music live channel." }
+  ],
+  "footprint": {
+    "national": false,
+    "states": ["Tamil Nadu", "Puducherry", "Andhra Pradesh", "Telangana", "Karnataka", "Kerala"],
+    "refs": ["G2-F45", "G2-F46"],
+    "inferred": true,
+    "note": "Home market inferred from its languages, channels and Chennai HQ; it is in Indian app stores, but no national marketing was found."
+  },
+  "affinities": [
+    { "affinity": "Movie buffs", "refs": ["G2-F43"] },
+    { "affinity": "Drama & serial viewers", "refs": ["G2-F43"] },
+    { "affinity": "News followers", "refs": ["G2-F45"] },
+    { "affinity": "Music lovers", "refs": ["G2-F45"] }
+  ],
+  "evidence": {},
+  "flags": [],
+  "related": []
+}

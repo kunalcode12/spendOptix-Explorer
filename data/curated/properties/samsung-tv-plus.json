@@ -1,0 +1,68 @@
+{
+  "id": "samsung-tv-plus",
+  "name": "Samsung TV Plus",
+  "aliases": ["SAMSUNG TV PLUS", "TV Plus"],
+  "about": "Samsung's free, ad-supported streaming TV (FAST) service of live channels and on-demand video, preinstalled on Samsung Smart TVs. In India since March 2021, now 200 channels including Indian news, film and music channels.",
+  "owner": { "value": "Samsung (operated in India by Samsung India)", "refs": ["G3-samsung-tv-plus-F1", "G3-samsung-tv-plus-F5"] },
+  "relevance": {
+    "value": "Global, localised for India",
+    "reason": "A global Samsung service with an India launch (2021), an India page and Indian channel partners such as Aaj Tak HD, India TV, ETV and ZEE5.",
+    "refs": ["G3-samsung-tv-plus-F1", "G3-samsung-tv-plus-F2", "G3-samsung-tv-plus-F5", "G3-samsung-tv-plus-F7", "G3-samsung-tv-plus-F13"]
+  },
+  "surfaces": [
+    {
+      "row": 18,
+      "environment": "CTV",
+      "environmentNote": "A FAST app preinstalled on Samsung Smart TVs and watched on the TV screen.",
+      "platforms": ["CTV/Smart TV"],
+      "media": ["Video"],
+      "mediaNote": "Ad-supported live channels; Magnite sells its India CTV inventory programmatically. Display not evidenced.",
+      "refs": ["G3-samsung-tv-plus-F1", "G3-samsung-tv-plus-F11", "G3-samsung-tv-plus-F13", "G3-samsung-tv-plus-F18"],
+      "mau": {
+        "verdict": "plausible",
+        "reference": 14000000,
+        "referenceLabel": "Available on 14M+ Samsung Smart TVs in India, Nov 2025 (devices, not users)",
+        "refs": ["G3-samsung-tv-plus-F2", "G3-samsung-tv-plus-F4"],
+        "note": "Samsung gives a device count and a 42% five-year MAU rise without an absolute India MAU; 8M users on 14M TVs is possible but unconfirmed."
+      }
+    }
+  ],
+  "languages": [
+    { "language": "Hindi", "depth": "core", "refs": ["G3-samsung-tv-plus-F3", "G3-samsung-tv-plus-F4", "G3-samsung-tv-plus-F9"] },
+    { "language": "English", "depth": "core", "refs": ["G3-samsung-tv-plus-F8", "G3-samsung-tv-plus-F9"] },
+    { "language": "Tamil", "depth": "full", "refs": ["G3-samsung-tv-plus-F3", "G3-samsung-tv-plus-F12", "A1-F4"] },
+    { "language": "Telugu", "depth": "full", "refs": ["G3-samsung-tv-plus-F5", "G3-samsung-tv-plus-F15", "A1-F4"] },
+    { "language": "Kannada", "depth": "full", "refs": ["A1-F4", "G3-samsung-tv-plus-F12"], "note": "Four Kannada news channels in Samsung's India feed (Asianet Suvarna News, News18 Kannada, Republic Kannada, TV9 Kannada)." },
+    { "language": "Malayalam", "depth": "full", "refs": ["A1-F4", "G3-samsung-tv-plus-F12"], "note": "Two Malayalam news channels in Samsung's India feed (Asianet News, News18 Keralam)." },
+    { "language": "Bengali", "depth": "full", "refs": ["A1-F4", "G3-samsung-tv-plus-F12"], "note": "Five Bengali news channels in Samsung's India feed (ABP Ananda, News18 Bangla, R Bangla, TV9 Bangla, Zee 24 Ghanta)." },
+    { "language": "Marathi", "depth": "full", "refs": ["A1-F4", "G3-samsung-tv-plus-F12"], "note": "Four Marathi news channels in Samsung's India feed (ABP Majha, NDTV Marathi, TV9 Marathi, Zee 24 Taas)." },
+    { "language": "Gujarati", "depth": "full", "refs": ["A1-F4", "G3-samsung-tv-plus-F12"], "note": "Five Gujarati news channels in Samsung's India feed (ABP Asmita, CNBC Bajar, News18 Gujarati, TV9 Gujarati, Zee 24 Kalak)." },
+    { "language": "Odia", "depth": "partial", "refs": ["A1-F4", "G3-samsung-tv-plus-F12"], "note": "One Odia channel in Samsung's India feed (News18 Odia)." },
+    { "language": "Punjabi", "depth": "partial", "refs": ["A1-F4"], "note": "One Punjabi channel in Samsung's India feed (News18 Punjab Haryana, \"a 24-hr Punjabi news channel\")." }
+  ],
+  "unclearLanguages": [],
+  "otherLanguages": ["Bhojpuri"],
+  "otherLanguagesRefs": ["G3-samsung-tv-plus-F10", "G3-samsung-tv-plus-F12"],
+  "categories": [
+    { "category": "Entertainment", "role": "primary", "refs": ["G3-samsung-tv-plus-F4"] },
+    { "category": "News", "role": "secondary", "refs": ["G3-samsung-tv-plus-F5", "G3-samsung-tv-plus-F6", "G3-samsung-tv-plus-F7"], "note": "Aaj Tak HD, India TV, ETV News channels." },
+    { "category": "Music", "role": "secondary", "refs": ["G3-samsung-tv-plus-F5", "G3-samsung-tv-plus-F8", "G3-samsung-tv-plus-F10"], "note": "B4U Music, ETV Music and other music channels." },
+    { "category": "Lifestyle", "role": "secondary", "refs": ["G3-samsung-tv-plus-F6", "G3-samsung-tv-plus-F9"], "note": "Food and yoga channels." }
+  ],
+  "footprint": { "national": true, "states": [], "refs": ["G3-samsung-tv-plus-F2", "G3-samsung-tv-plus-F11"] },
+  "affinities": [
+    { "affinity": "News followers", "refs": ["G3-samsung-tv-plus-F5", "G3-samsung-tv-plus-F6", "G3-samsung-tv-plus-F7"] },
+    { "affinity": "Movie buffs", "refs": ["G3-samsung-tv-plus-F3", "G3-samsung-tv-plus-F10", "G3-samsung-tv-plus-F11"] },
+    { "affinity": "Drama & serial viewers", "refs": ["G3-samsung-tv-plus-F3", "G3-samsung-tv-plus-F11"] },
+    { "affinity": "Music lovers", "refs": ["G3-samsung-tv-plus-F5", "G3-samsung-tv-plus-F8", "G3-samsung-tv-plus-F10"] },
+    { "affinity": "Auto intenders", "refs": ["G3-samsung-tv-plus-F9", "G3-samsung-tv-plus-F16"] },
+    { "affinity": "Sports fans", "refs": ["G3-samsung-tv-plus-F16"] },
+    { "affinity": "Tech & gadget enthusiasts", "refs": ["G3-samsung-tv-plus-F2"] }
+  ],
+  "evidence": {},
+  "flags": [
+    { "kind": "localised", "label": "Global service, localised for India", "detail": "Samsung runs TV Plus worldwide; the India edition carries Indian channels and is sold to Indian advertisers." },
+    { "kind": "mau", "label": "Users figure not confirmed", "detail": "The CSV's 8M matches no source; Samsung's 14M+ is a count of TVs, not monthly users." }
+  ],
+  "related": []
+}

@@ -1,0 +1,89 @@
+{
+  "version": "geo.v1",
+  "about": "Inputs for the geography model: where the users of each content language live, across 8 metros and the rest of each state or union territory. Every value is as published in the cited source (ledger refs). Splits and scaling are done in scripts/build-data.ts, not here.",
+  "refs": {
+    "statePop2011": ["B2-S1"],
+    "statePop2026": ["B2-POP"],
+    "hindiEnglishPct": ["B2-S4", "B2-S3"],
+    "motherTongue": ["B2-S1"],
+    "internet": ["B2-TRAI"],
+    "metroPop2011": ["B2-UA"],
+    "metroComposition": ["B2-S2-0700", "B2-S2-1900", "B2-S2-2400", "B2-S2-2700", "B2-S2-2800", "B2-S2-2900", "B2-S2-3300"]
+  },
+  "india": { "pop2011": 1210854977, "internetUrbanPer100": 129.03, "internetPer100": 77.94 },
+  "states": {
+    "Andhra Pradesh": { "pop2011": 49386799, "pop2026": 53740000, "hindiPct": 12.59, "englishPct": 13.06, "internetPer100": 75.77, "note": "2011 population is the residual-AP part of undivided Andhra Pradesh (statisticstimes); language % are for undivided AP." },
+    "Arunachal Pradesh": { "pop2011": 1383727, "pop2026": 1608000, "hindiPct": 62.76, "englishPct": 23.08, "internetPer100": 76.19 },
+    "Assam": { "pop2011": 31205576, "pop2026": 36815000, "hindiPct": 25.24, "englishPct": 8.05, "internetPer100": 67.05 },
+    "Bihar": { "pop2011": 104099452, "pop2026": 132850000, "hindiPct": 89.37, "englishPct": 2.72, "internetPer100": 50.93 },
+    "Chhattisgarh": { "pop2011": 25545198, "pop2026": 31311000, "hindiPct": 93.64, "englishPct": 2.29, "internetPer100": 66.94 },
+    "Goa": { "pop2011": 1458545, "pop2026": 1601000, "hindiPct": 53.34, "englishPct": 41.8, "internetPer100": 146.65 },
+    "Gujarat": { "pop2011": 60439692, "pop2026": 74343000, "hindiPct": 43.63, "englishPct": 12.44, "internetPer100": 86.58 },
+    "Haryana": { "pop2011": 25351462, "pop2026": 31409000, "hindiPct": 95.34, "englishPct": 15.59, "internetPer100": 112.31 },
+    "Himachal Pradesh": { "pop2011": 6864602, "pop2026": 7588000, "hindiPct": 96.57, "englishPct": 10.64, "internetPer100": 97.67 },
+    "Jharkhand": { "pop2011": 32988134, "pop2026": 41108000, "hindiPct": 85.43, "englishPct": 5.15, "internetPer100": 56.77 },
+    "Karnataka": { "pop2011": 61095297, "pop2026": 69074000, "hindiPct": 12.27, "englishPct": 11.83, "internetPer100": 103.78 },
+    "Kerala": { "pop2011": 33406061, "pop2026": 36239000, "hindiPct": 9.12, "englishPct": 20.15, "internetPer100": 99.86 },
+    "Madhya Pradesh": { "pop2011": 72626809, "pop2026": 89965000, "hindiPct": 95.74, "englishPct": 5.44, "internetPer100": 63.38 },
+    "Maharashtra": { "pop2011": 112374333, "pop2026": 129584000, "hindiPct": 52.09, "englishPct": 14.32, "internetPer100": 100.4 },
+    "Manipur": { "pop2011": 2855794, "pop2026": 3318000, "hindiPct": 18.44, "englishPct": 31.62, "internetPer100": 67.72 },
+    "Meghalaya": { "pop2011": 2966889, "pop2026": 3447000, "hindiPct": 13.95, "englishPct": 15.61, "internetPer100": 74.59 },
+    "Mizoram": { "pop2011": 1097206, "pop2026": 1275000, "hindiPct": 7.01, "englishPct": 15.5, "internetPer100": 102.75 },
+    "Nagaland": { "pop2011": 1978502, "pop2026": 2299000, "hindiPct": 15.89, "englishPct": 32.57, "internetPer100": 62.79 },
+    "Odisha": { "pop2011": 41974218, "pop2026": 47221000, "hindiPct": 18.76, "englishPct": 17.23, "internetPer100": 65.97 },
+    "Punjab": { "pop2011": 27743338, "pop2026": 31370000, "hindiPct": 51.04, "englishPct": 30.05, "internetPer100": 95.44 },
+    "Rajasthan": { "pop2011": 68548437, "pop2026": 83879000, "hindiPct": 95.04, "englishPct": 4.55, "internetPer100": 69.74 },
+    "Sikkim": { "pop2011": 610577, "pop2026": 709000, "hindiPct": 47.96, "englishPct": 27.69, "internetPer100": 88.23 },
+    "Tamil Nadu": { "pop2011": 72147030, "pop2026": 77582000, "hindiPct": 2.11, "englishPct": 18.49, "internetPer100": 88.43 },
+    "Telangana": { "pop2011": 35193978, "pop2026": 38665000, "hindiPct": 12.59, "englishPct": 13.06, "internetPer100": 99.05, "note": "2011 population is the Telangana part of undivided Andhra Pradesh (statisticstimes); language % are for undivided AP." },
+    "Tripura": { "pop2011": 3673917, "pop2026": 4268000, "hindiPct": 9.95, "englishPct": 7.53, "internetPer100": 70.69 },
+    "Uttar Pradesh": { "pop2011": 199812341, "pop2026": 243466000, "hindiPct": 97.4, "englishPct": 6.42, "internetPer100": 63.82 },
+    "Uttarakhand": { "pop2011": 10086292, "pop2026": 12028000, "hindiPct": 97.19, "englishPct": 8.36, "internetPer100": 88.67 },
+    "West Bengal": { "pop2011": 91276115, "pop2026": 100631000, "hindiPct": 13.83, "englishPct": 6.7, "internetPer100": 69.97 },
+    "Andaman and Nicobar Islands": { "pop2011": 380581, "pop2026": 406000, "hindiPct": 79.87, "englishPct": 21.94, "internetPer100": 113.36 },
+    "Chandigarh": { "pop2011": 1055450, "pop2026": 1270000, "hindiPct": 94.05, "englishPct": 41.62, "internetPer100": 121.27 },
+    "Dadra and Nagar Haveli and Daman and Diu": {
+      "parts2011": [
+        { "name": "Dadra & Nagar Haveli", "pop2011": 343709, "hindiPct": 57.5, "englishPct": 10.34 },
+        { "name": "Daman & Diu", "pop2011": 243247, "hindiPct": 76.19, "englishPct": 15.38 }
+      ],
+      "pop2026": 1593000,
+      "internetPer100": 57.01,
+      "note": "Merged in 2020: 2011 populations are summed and language % weighted by 2011 population."
+    },
+    "Delhi": { "pop2011": 16787941, "pop2026": 22674000, "hindiPct": 96.75, "englishPct": 31.72, "internetPer100": 176.43 },
+    "Jammu and Kashmir": { "pop2026": 13927000, "hindiPct": 38.0, "englishPct": 15.98, "internetPer100": 87.48, "splitOf": "undividedJK" },
+    "Ladakh": { "pop2026": 306000, "hindiPct": 38.0, "englishPct": 15.98, "internetPer100": 146.48, "splitOf": "undividedJK" },
+    "Lakshadweep": { "pop2011": 64473, "pop2026": 70000, "hindiPct": 17.87, "englishPct": 19.3, "internetPer100": 102.99 },
+    "Puducherry": { "pop2011": 1247953, "pop2026": 1771000, "hindiPct": 3.87, "englishPct": 28.1, "internetPer100": 76.98 }
+  },
+  "splits": {
+    "undividedJK": { "pop2011": 12541302, "by": "pop2026", "note": "Census 2011 Jammu & Kashmir included Ladakh; split by the 2026 population ratio." },
+    "undividedAP": { "states": ["Andhra Pradesh", "Telangana"], "by": "pop2011", "note": "Census 2011 language counts for undivided Andhra Pradesh are split by the 2011 populations of the two successor states." }
+  },
+  "motherTongue": {
+    "about": "Census 2011 C-16 speakers by language for every state holding at least 1% of the language's speakers. The rest of the India total is spread over the other states by 2011 population.",
+    "Bengali": { "india": 97237669, "states": { "West Bengal": 78698852, "Assam": 9024324, "Jharkhand": 3213423, "Tripura": 2414774 } },
+    "Marathi": { "india": 83026680, "states": { "Maharashtra": 77461172, "Karnataka": 2064906, "Madhya Pradesh": 1231285, "Gujarat": 920345 } },
+    "Telugu": { "india": 81127740, "states": { "undividedAP": 70667780, "Tamil Nadu": 4234302, "Karnataka": 3569400, "Maharashtra": 1320880 } },
+    "Tamil": { "india": 69026881, "states": { "Tamil Nadu": 63753997, "Karnataka": 2110128, "Puducherry": 1100976, "undividedAP": 713848 } },
+    "Gujarati": { "india": 55492554, "states": { "Gujarat": 51958730, "Maharashtra": 2371743 } },
+    "Kannada": { "india": 43706512, "states": { "Karnataka": 40651090, "Tamil Nadu": 1286175, "Maharashtra": 1000463, "undividedAP": 534144 } },
+    "Odia": { "india": 37521324, "states": { "Odisha": 34712170, "Chhattisgarh": 913581, "Jharkhand": 531077 } },
+    "Malayalam": { "india": 34838819, "states": { "Kerala": 32413213, "Karnataka": 774057, "Tamil Nadu": 726096, "Maharashtra": 366153 } },
+    "Punjabi": { "india": 33124726, "states": { "Punjab": 24917885, "Haryana": 2400883, "Rajasthan": 2274342, "Delhi": 873477, "Himachal Pradesh": 615022, "Uttar Pradesh": 508736 } },
+    "Hindi": { "india": 528347193 },
+    "English": { "india": 259678 }
+  },
+  "metros": {
+    "about": "Urban-agglomeration population (Census 2011) and the city corporation's mother-tongue shares in % (Census 2011 C-16 town tables). A share published as '<x%' is entered as x/2; a language not listed is entered as half the smallest listed share.",
+    "Mumbai": { "state": "Maharashtra", "uaPop2011": 18394912, "pct": { "Marathi": 35.4, "Hindi": 28.92, "Gujarati": 11.48, "Tamil": 2.37, "Telugu": 1.63, "Bengali": 1.14, "Malayalam": 0.97, "Punjabi": 0.89, "Odia": 0.42, "Kannada": 0.21 }, "notes": "Kannada published as <0.42%." },
+    "Delhi": { "state": "Delhi", "uaPop2011": 16349831, "pct": { "Hindi": 84.63, "Punjabi": 5.31, "Bengali": 1.3, "Malayalam": 0.54, "Tamil": 0.5, "Gujarati": 0.25, "Odia": 0.23, "Marathi": 0.16, "Telugu": 0.16, "Kannada": 0.055 }, "notes": "Urban NCT of Delhi row; Kannada published as <0.11%." },
+    "Bengaluru": { "state": "Karnataka", "uaPop2011": 8520435, "pct": { "Kannada": 42.07, "Tamil": 16.34, "Telugu": 13.73, "Hindi": 5.61, "Malayalam": 3.16, "Marathi": 2.05, "Bengali": 0.65, "Gujarati": 0.52, "Odia": 0.46, "Punjabi": 0.1 }, "notes": "Punjabi published as <0.20%." },
+    "Hyderabad": { "state": "Telangana", "uaPop2011": 7677018, "pct": { "Telugu": 58.54, "Hindi": 6.36, "Marathi": 1.54, "Tamil": 1.09, "Kannada": 0.94, "Gujarati": 0.46, "Malayalam": 0.38, "Odia": 0.31, "Bengali": 0.26, "Punjabi": 0.19 } },
+    "Chennai": { "state": "Tamil Nadu", "uaPop2011": 8653521, "pct": { "Tamil": 78.34, "Telugu": 9.3, "Hindi": 3.43, "Malayalam": 2.26, "Gujarati": 0.69, "Kannada": 0.48, "Marathi": 0.39, "Bengali": 0.17, "Odia": 0.08, "Punjabi": 0.06 } },
+    "Pune": { "state": "Maharashtra", "uaPop2011": 5057709, "pct": { "Marathi": 67.89, "Hindi": 16.89, "Telugu": 2.52, "Gujarati": 2.25, "Kannada": 1.92, "Tamil": 0.91, "Malayalam": 0.67, "Bengali": 0.62, "Punjabi": 0.54, "Odia": 0.18 } },
+    "Kolkata": { "state": "West Bengal", "uaPop2011": 14057991, "pct": { "Bengali": 61.45, "Hindi": 22.84, "Odia": 0.58, "Gujarati": 0.57, "Punjabi": 0.35, "Tamil": 0.14, "Telugu": 0.12, "Malayalam": 0.1, "Marathi": 0.04, "Kannada": 0.02 }, "notes": "Kannada not listed; half the smallest listed share used." },
+    "Ahmedabad": { "state": "Gujarat", "uaPop2011": 6357693, "pct": { "Gujarati": 68.46, "Hindi": 21.87, "Marathi": 2.02, "Punjabi": 0.35, "Malayalam": 0.33, "Tamil": 0.31, "Bengali": 0.27, "Telugu": 0.22, "Kannada": 0.08, "Odia": 0.07 } }
+  }
+}

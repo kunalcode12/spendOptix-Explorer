@@ -1,0 +1,76 @@
+{
+  "id": "jio-set-top-box",
+  "name": "Jio Set-Top Box",
+  "aliases": ["Jio Setup Box", "Jio Set Top Box", "Jio 4K Set Top Box", "JioFiber STB"],
+  "about": "Jio's 4K set-top box for JioFiber/JioAirFiber homes: live TV (1000+ channels), 15+ OTT apps, JioStore apps and JioGames. JioTV+ is its preinstalled TV app.",
+  "owner": { "value": "Reliance Jio / Jio Platforms, India", "refs": ["G1-F25", "G1-F30"] },
+  "relevance": {
+    "value": "Indian",
+    "reason": "Sold only in India in INR and works only with JioHome connections; carries Indian live channels.",
+    "refs": ["G1-F22", "G1-F28", "G1-F30"]
+  },
+  "surfaces": [
+    {
+      "row": 16,
+      "environment": "CTV",
+      "environmentNote": "A TV set-top box.",
+      "platforms": ["CTV/Smart TV"],
+      "media": ["Video"],
+      "mediaNote": "Live TV and OTT video via JioTV+; a reseller sells non-skippable STB video ads. A banner format was not verified.",
+      "refs": ["G1-F28", "G1-F30", "G1-F33"],
+      "mau": {
+        "verdict": "plausible",
+        "reference": 30000000,
+        "referenceLabel": "Jio fixed-broadband homes, Sep-2026 quarter (15.1M of them JioAirFiber)",
+        "refs": ["G1-F31", "G1-F33"],
+        "note": "STB units are not disclosed. The CSV's 15M sits inside Jio's 30M broadband homes and near a reseller's 17.3M households."
+      }
+    }
+  ],
+  "languages": [
+    { "language": "Hindi", "depth": "core", "refs": ["G1-F28"] },
+    { "language": "English", "depth": "core", "refs": ["G1-F22"] },
+    { "language": "Tamil", "depth": "core", "refs": ["G1-F28"] },
+    { "language": "Telugu", "depth": "core", "refs": ["G1-F28"] },
+    { "language": "Kannada", "depth": "core", "refs": ["G1-F28"] },
+    { "language": "Malayalam", "depth": "core", "refs": ["G1-F28"] },
+    { "language": "Bengali", "depth": "core", "refs": ["G1-F28"] },
+    { "language": "Marathi", "depth": "core", "refs": ["G1-F28"] }
+  ],
+  "unclearLanguages": [
+    { "language": "Gujarati", "note": "Not verified for the box's TV app (same basis as JioTV+)." },
+    { "language": "Punjabi", "note": "Not verified." },
+    { "language": "Odia", "note": "Not verified." }
+  ],
+  "otherLanguages": [],
+  "categories": [
+    { "category": "Entertainment", "role": "primary", "refs": ["G1-F22", "G1-F30"] },
+    { "category": "Sports", "role": "secondary", "refs": ["G1-F28"] },
+    { "category": "News", "role": "secondary", "refs": ["G1-F28"] },
+    { "category": "Music", "role": "secondary", "refs": ["G1-F28"] },
+    { "category": "Kids", "role": "secondary", "refs": ["G1-F22"] },
+    { "category": "Gaming", "role": "secondary", "refs": ["G1-F30"], "note": "JioGames, 150+ games." }
+  ],
+  "footprint": { "national": true, "states": [], "refs": ["G1-F22", "G1-F31"], "note": "National, within JioHome service areas." },
+  "affinities": [
+    { "affinity": "Sports fans", "refs": ["G1-F22", "G1-F25"] },
+    { "affinity": "News followers", "refs": ["G1-F28"] },
+    { "affinity": "Music lovers", "refs": ["G1-F28"] },
+    { "affinity": "Young parents", "refs": ["G1-F22"] },
+    { "affinity": "Movie buffs", "refs": ["G1-F22"] },
+    { "affinity": "Drama & serial viewers", "refs": ["G1-F22"] }
+  ],
+  "evidence": {
+    "gender": {
+      "male": 0.67,
+      "refs": ["G1-F33"],
+      "label": "Reseller listing for Jio TV CTV on the JioFiber set-top box: 67% male (audience figures labelled \"Jio TV\", scope unclear)",
+      "weak": true
+    }
+  },
+  "flags": [
+    { "kind": "related", "label": "Overlaps JioTV+", "detail": "The box's own TV app is JioTV+ (rows 6 and 13), so the same homes sit in both inventories. Kept separate because the CSV prices the box as its own line." },
+    { "kind": "naming", "label": "Name corrected", "detail": "The CSV's \"Jio Setup Box\" is a misspelling of Jio Set-Top Box." }
+  ],
+  "related": [{ "id": "jiotv-plus", "note": "Preinstalled TV app of this box; overlapping homes." }]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "soda-reels",
+  "name": "Soda Reels",
+  "aliases": ["Soda Reels - Drama & show", "Soda Reels: Short Dramas"],
+  "about": "A free, ad-supported app of bite-sized vertical short dramas (romance, revenge, billionaire romance, suspense) for Android and iOS. No Indian-language content found.",
+  "owner": { "value": "LY Technology (China flag on a store mirror; earlier listed as YU QIAODAN)", "refs": ["G4-F58", "G4-F62", "G4-F65"] },
+  "relevance": {
+    "value": "Foreign-focused",
+    "reason": "A foreign developer's short-drama app with no India-specific or Indian-language content; Hindi and Bengali appear only as iOS menu languages. It is on India's App Store, but a mainly foreign catalogue makes it Foreign-focused rather than \"Global, available in India\".",
+    "refs": ["G4-F61", "G4-F62", "G4-F64"]
+  },
+  "surfaces": [
+    {
+      "row": 9,
+      "environment": "OTT",
+      "environmentNote": "A mobile video-streaming catalogue app of short dramas.",
+      "platforms": ["Android", "iOS"],
+      "media": ["Video"],
+      "mediaNote": "Ads present (26 ad-network SDKs; the iOS app declares advertising). Display slots not evidenced.",
+      "refs": ["G4-F58", "G4-F60", "G4-F64", "A1-F3"],
+      "mau": {
+        "verdict": "unverifiable",
+        "reference": null,
+        "referenceLabel": "appgoblin model: about 1.7M monthly users, scope unstated",
+        "refs": ["G4-F59"],
+        "note": "No India figure was found."
+      }
+    }
+  ],
+  "languages": [],
+  "unclearLanguages": [{ "language": "All", "note": "No content language is stated anywhere; Hindi and Bengali appear only as menu languages of the iOS app." }],
+  "otherLanguages": [],
+  "categories": [{ "category": "Entertainment", "role": "primary", "refs": ["G4-F61"] }],
+  "footprint": {
+    "national": true,
+    "states": [],
+    "refs": ["G4-F64", "A1-F3"],
+    "inferred": true,
+    "note": "Its iOS app, which names the same developer website as the Android app, is on India's App Store; no state editions."
+  },
+  "affinities": [{ "affinity": "Drama & serial viewers", "refs": ["G4-F61", "G4-F62"] }],
+  "evidence": {},
+  "flags": [
+    { "kind": "foreign", "label": "Foreign-focused", "detail": "Hidden by default." },
+    {
+      "kind": "naming",
+      "label": "Two sellers, one developer site",
+      "detail": "The iOS app is sold by STATION DEPART POINT and the Android app is listed under LY Technology, but both name jinchuanlingyun.com as the developer website, so they are treated as one product."
+    }
+  ],
+  "related": [{ "id": "fun-drama", "note": "Both developer websites use the same template footer; common ownership is not verified." }]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "learncbse",
+  "name": "LearnCBSE",
+  "aliases": ["learncbse.in", "Learn CBSE", "LearnCBSE.in"],
+  "about": "Free study material for the CBSE and NCERT curricula (NCERT solutions, sample papers, notes) plus NEET and JEE Main material, aimed at school students (Classes 3–12) and teachers.",
+  "owner": { "value": "Not disclosed on the site", "refs": ["G6-F44", "G6-F45"] },
+  "relevance": {
+    "value": "Indian",
+    "reason": "Indian school curriculum and Indian entrance exams; 93.6% of visits from India.",
+    "refs": ["G6-F40", "G6-F46"]
+  },
+  "surfaces": [
+    {
+      "row": 25,
+      "environment": "Web/mWeb",
+      "environmentNote": "The CSV row is the website.",
+      "platforms": ["Web"],
+      "media": ["Display"],
+      "mediaNote": "The privacy policy says Google and other third-party ad companies serve ads. No on-site video.",
+      "refs": ["G6-F42", "G6-F45"],
+      "mau": {
+        "verdict": "questioned",
+        "reference": 7120000,
+        "referenceLabel": "Semrush, Nov 2026: 7.12M visits from India (9.42M in Oct)",
+        "refs": ["G6-F46"],
+        "note": "The CSV's 10M monthly users is above the monthly India visits; no panel figure exists."
+      }
+    }
+  ],
+  "languages": [
+    { "language": "English", "depth": "core", "refs": ["G6-F40"] },
+    { "language": "Hindi", "depth": "partial", "refs": ["G6-F41"], "note": "A Hindi-subject hub and Hindi EVS for Classes 3–4; other subjects are in English." }
+  ],
+  "unclearLanguages": [],
+  "otherLanguages": ["Sanskrit", "Urdu"],
+  "otherLanguagesRefs": ["G6-F41"],
+  "categories": [{ "category": "Education", "role": "primary", "refs": ["G6-F40", "G6-F46"] }],
+  "footprint": { "national": true, "states": [], "refs": ["G6-F40", "G6-F46"], "note": "CBSE is a national board." },
+  "affinities": [{ "affinity": "Students & exam aspirants", "refs": ["G6-F40", "G6-F44"] }],
+  "evidence": {
+    "under18": {
+      "share": 0.5,
+      "refs": ["G6-F40", "G6-F44"],
+      "label": "Assumption: the site serves Classes 3–12, so about half its users are taken to be under 18. No published figure."
+    }
+  },
+  "flags": [
+    { "kind": "minors", "label": "Large under-18 audience", "detail": "Many users are school students. The age bands cover adults only; when an age filter is on, the estimated under-18 share is removed from reach. Check ad policies for minors before buying." },
+    { "kind": "mau", "label": "Users figure questioned", "detail": "10M monthly users is above Semrush's 7.12M monthly India visits (Nov 2026). Kept as given, confidence Low." }
+  ],
+  "related": []
+}

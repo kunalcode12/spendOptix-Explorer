@@ -1,0 +1,99 @@
+{
+  "id": "zee5",
+  "name": "ZEE5",
+  "aliases": ["Zee 5", "ZEE5: Movies, TV Shows, Series", "Z5", "OZEE (former name)"],
+  "about": "Zee Entertainment's multilingual streaming service (subscription and ad-supported tiers): films, web series, Zee TV serials, 90+ live channels including news, sports (FIFA World Cup 2026, cricket), a kids hub and music videos.",
+  "owner": { "value": "Zee Entertainment Enterprises Ltd (ZEEL), Mumbai, India", "refs": ["G2-F18", "G2-F19"] },
+  "relevance": {
+    "value": "Indian",
+    "reason": "Indian owner; India App Store listing with INR plans and language packs; Zee's Indian regional channels and Indian live news.",
+    "refs": ["G2-F5", "G2-F9", "G2-F10", "G2-F11", "G2-F15"]
+  },
+  "surfaces": [
+    {
+      "row": 4,
+      "environment": "OTT",
+      "environmentNote": "A video-streaming catalogue app and site on mobile and desktop.",
+      "platforms": ["Android", "iOS", "Web"],
+      "media": ["Video", "Display"],
+      "mediaNote": "ZEE5 Ads Manager sells bumper, pre-, mid- and post-roll video plus display (300x250, 728x90, 320x50, native).",
+      "refs": ["G2-F1", "G2-F6", "G2-F16", "G2-F17"],
+      "mau": {
+        "verdict": "unverifiable",
+        "reference": null,
+        "referenceLabel": "No current ZEE5 MAU is published",
+        "refs": ["G2-F18", "G2-F19", "G2-F25", "G2-F26"],
+        "note": "FY26–FY27 results coverage gives no MAU. The last figure seen is 119.5M monthly users for Dec 2022 (Wikipedia, scope not stated)."
+      }
+    },
+    {
+      "row": 19,
+      "environment": "CTV",
+      "environmentNote": "ZEE5 has TV apps for Android/Google TV, Samsung Tizen, LG webOS, Apple TV, Fire TV and Chromecast.",
+      "platforms": ["CTV/Smart TV"],
+      "media": ["Video"],
+      "mediaNote": "CTV video ads, including pause ads. CTV display appears only on a reseller page, so it is not claimed.",
+      "refs": ["G2-F16", "G2-F21", "G2-F28"],
+      "mau": {
+        "verdict": "unverifiable",
+        "reference": null,
+        "referenceLabel": "No ZEE5 CTV monthly figure is published",
+        "refs": ["G2-F22", "G2-F23", "G2-F28"],
+        "note": "Only event figures exist: 46.07M CTV viewers for the FIFA World Cup 2026 final. A reseller's 40M CTV MAU claim is unverified."
+      }
+    }
+  ],
+  "languages": [
+    { "language": "Hindi", "depth": "core", "refs": ["G2-F3", "G2-F8", "G2-F9"] },
+    { "language": "Tamil", "depth": "core", "refs": ["G2-F3", "G2-F8", "G2-F9", "G2-F19"] },
+    { "language": "Telugu", "depth": "core", "refs": ["G2-F3", "G2-F8", "G2-F9", "G2-F19"] },
+    { "language": "Kannada", "depth": "core", "refs": ["G2-F3", "G2-F8", "G2-F9", "G2-F19"] },
+    { "language": "Malayalam", "depth": "core", "refs": ["G2-F3", "G2-F8", "G2-F9", "G2-F19"] },
+    { "language": "Bengali", "depth": "core", "refs": ["G2-F3", "G2-F8", "G2-F9", "G2-F19"] },
+    { "language": "Marathi", "depth": "core", "refs": ["G2-F3", "G2-F8", "G2-F9", "G2-F15", "G2-F19"] },
+    { "language": "English", "depth": "full", "refs": ["G2-F14", "G2-F15"], "note": "A dedicated English movie section (about 80 titles) and English news channels." },
+    { "language": "Punjabi", "depth": "full", "refs": ["G2-F9", "G2-F11"], "note": "About 60 Punjabi shows; part of the Hindi, Punjabi & Bhojpuri pack." },
+    { "language": "Odia", "depth": "full", "refs": ["G2-F9", "G2-F10"], "note": "About 97 Odia shows including Zee Sarthak titles; Bengali & Odia pack." },
+    { "language": "Gujarati", "depth": "partial", "refs": ["G2-F8", "G2-F12", "G2-F13"], "note": "Listed, but only about 4 films and 2 shows are visible and there is no Gujarati pack." }
+  ],
+  "unclearLanguages": [],
+  "otherLanguages": ["Bhojpuri"],
+  "otherLanguagesRefs": ["G2-F8", "G2-F9"],
+  "categories": [
+    { "category": "Entertainment", "role": "primary", "refs": ["G2-F1", "G2-F6"] },
+    { "category": "Regional", "role": "secondary", "refs": ["G2-F9", "B3-14"], "note": "Six regional language packs; non-Hindi languages are about 50% of consumption." },
+    { "category": "Kids", "role": "secondary", "refs": ["G2-F24"], "note": "KidZ hub, 140+ titles." },
+    { "category": "News", "role": "secondary", "refs": ["G2-F15"], "note": "Live news channels (Zee News, Zee Business, WION and others)." },
+    { "category": "Sports", "role": "secondary", "refs": ["G2-F7", "G2-F22"], "note": "FIFA World Cup 2026 and live cricket." },
+    { "category": "Music", "role": "secondary", "refs": ["G2-F7", "G2-F15"], "note": "Music videos and live music channels." }
+  ],
+  "footprint": { "national": true, "states": [], "refs": ["G2-F9", "G2-F19"] },
+  "affinities": [
+    { "affinity": "Movie buffs", "refs": ["G2-F3", "G2-F14"] },
+    { "affinity": "Drama & serial viewers", "refs": ["G2-F20"] },
+    { "affinity": "Sports fans", "refs": ["G2-F22"] },
+    { "affinity": "Cricket fans", "refs": ["G2-F7"] },
+    { "affinity": "News followers", "refs": ["G2-F15"] },
+    { "affinity": "Business & finance followers", "refs": ["G2-F15"] },
+    { "affinity": "Young parents", "refs": ["G2-F24"] },
+    { "affinity": "Music lovers", "refs": ["G2-F7"] }
+  ],
+  "evidence": {
+    "languageAnchor": {
+      "languages": ["Hindi"],
+      "share": 0.5,
+      "refs": ["B3-14"],
+      "label": "ZEE5: non-Hindi languages were 50% of total consumption (Jul 2023–Jul 2024)"
+    },
+    "gender": {
+      "male": 0.64,
+      "refs": ["G2-F29"],
+      "label": "Reseller (The Media Ant) claims 64% male / 36% female; unverified"
+    }
+  },
+  "flags": [
+    { "kind": "merged", "label": "Two CSV rows, one property", "detail": "Rows 4 (OTT) and 19 (CTV) share the CSV name and are the same service on mobile/web and on TV. Kept as two screens; reach never adds them." },
+    { "kind": "mau", "label": "No current MAU", "detail": "ZEE5 has published no MAU since 2022, so the CSV's 79M and 7.5M cannot be checked." }
+  ],
+  "related": []
+}

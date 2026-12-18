@@ -1,0 +1,72 @@
+{
+  "id": "aaj-tak",
+  "name": "Aaj Tak",
+  "aliases": ["Hindi News:Aaj Tak Live TV App", "Aaj Tak Live Hindi News India", "AajTak", "आजतक", "aajtak.in", "Aaj Tak Live TV App"],
+  "about": "The Hindi news brand of the India Today Group. The app streams the Aaj Tak TV channel live with news, short videos and radio; aajtak.in is the matching website, with a Bengali edition (AajTak Bangla).",
+  "owner": { "value": "Living Media India Ltd / TV Today Network (India Today Group), Noida, India", "refs": ["G2-F60", "G2-F64", "G2-F65", "G2-F67"] },
+  "relevance": {
+    "value": "Indian",
+    "reason": "Indian owner; Hindi Indian news with Indian state sections; India is 92.7% of web traffic.",
+    "refs": ["G2-F60", "G2-F65", "G2-F68"]
+  },
+  "surfaces": [
+    {
+      "row": 3,
+      "environment": "App",
+      "environmentNote": "The CSV says OTT, but it is a news app (store category News) that also streams the TV channel.",
+      "environmentCorrected": true,
+      "platforms": ["Android", "iOS"],
+      "media": ["Video", "Display"],
+      "mediaNote": "Ads before the live stream (user reviews); display ad SDKs (AdMob, Taboola, Amazon) detected in the app.",
+      "refs": ["G2-F60", "G2-F62", "G2-F63", "G2-F64"],
+      "mau": {
+        "verdict": "plausible",
+        "reference": 12700000,
+        "referenceLabel": "Comscore, Apr 2020: Aaj Tak app 12.7M unique visitors (company release)",
+        "refs": ["G2-F69", "G2-F64"],
+        "note": "The only app figure found is from 2020; the CSV's 15M is close to it."
+      }
+    },
+    {
+      "row": 30,
+      "environment": "Web/mWeb",
+      "environmentNote": "aajtak.in is a website (93% of India traffic on mobile).",
+      "platforms": ["Web"],
+      "media": ["Video", "Display"],
+      "mediaNote": "Live TV in its own video player (not a YouTube embed), plus Videos and News Reels sections; display slots labelled Advertisement.",
+      "refs": ["G2-F65", "G2-F68", "A1-F9"],
+      "mau": {
+        "verdict": "plausible",
+        "reference": 80420000,
+        "referenceLabel": "Semrush, Nov 2026: 80.42M visits from India (visits, not users)",
+        "refs": ["G2-F68", "G2-F70"],
+        "note": "Users must be fewer than visits; 70M users against 80.4M India visits is possible only if Semrush undercounts visits. Comscore Feb 2020 gave 53M+ mobile-web unique visitors."
+      }
+    }
+  ],
+  "languages": [
+    { "language": "Hindi", "depth": "core", "refs": ["G2-F60", "G2-F64", "G2-F65"] },
+    { "language": "Bengali", "depth": "full", "refs": ["G2-F65", "G2-F66"], "note": "AajTak Bangla edition (bangla.aajtak.in), linked from aajtak.in." }
+  ],
+  "unclearLanguages": [{ "language": "English", "note": "aajtak.in has an English toggle whose target was not verified; English news sits with the sister brand India Today." }],
+  "otherLanguages": [],
+  "categories": [
+    { "category": "News", "role": "primary", "refs": ["G2-F60", "G2-F64", "G2-F65"] }
+  ],
+  "categoryNotes": "Business, education, sports and entertainment are sections of a news site, not separate product lines, so they show as affinities rather than categories.",
+  "footprint": { "national": true, "states": [], "refs": ["G2-F65", "G2-F68"], "note": "National Hindi news with Hindi-belt state sections." },
+  "affinities": [
+    { "affinity": "News followers", "refs": ["G2-F62", "G2-F64"] },
+    { "affinity": "Sports fans", "refs": ["G2-F65"], "note": "Sports section; no live cricket product verified, so not Cricket fans (rule AF1)." },
+    { "affinity": "Business & finance followers", "refs": ["G2-F65"] },
+    { "affinity": "Students & exam aspirants", "refs": ["G2-F65"] },
+    { "affinity": "Auto intenders", "refs": ["G2-F65"] },
+    { "affinity": "Tech & gadget enthusiasts", "refs": ["G2-F65"] }
+  ],
+  "evidence": {},
+  "flags": [
+    { "kind": "merged", "label": "Two CSV rows, one property", "detail": "\"Hindi News:Aaj Tak Live TV App\" (row 3) and aajtak.in (row 30) are the same brand and owner: the app and its website. Kept as two screens; reach never adds them." },
+    { "kind": "environment", "label": "Row 3 environment corrected", "detail": "The CSV lists the app as OTT; it is a news app, so it is treated as App." }
+  ],
+  "related": []
+}
